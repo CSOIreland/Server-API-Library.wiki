@@ -1,5 +1,5 @@
 <details>
- <summary>API</summary>
+ <summary>Server API Library</summary>
 
   * [Home](https://github.com/PC-Axis/PXStat/wiki/API)
 
