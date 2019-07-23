@@ -8,6 +8,7 @@ API Library eMail
 <details>
 <summary>
 Send - Details
+Send an Email by using the default template.
 </summary>
 
 Returns `void`
@@ -18,12 +19,7 @@ Returns `void`
 
 **Method:** `???`
 
-**Parameters:**
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`language`  | String  | null or empty |ISO Language Code  |
-|`dateFrom` | Date  ('YYYY-MM-DD')  | null or empty | Date from details |
+**Parameters:** `N/A` 
 
 **Return:** `void`
 
