@@ -66,7 +66,7 @@ Search for User at Active Directory in the configured Domain. Returns the Active
 <summary>
 IsAuthenticated- Details  
 </summary>  
-Checks if the user is authenticated against Active Directory. Returns the Active Directory User.
+Checks if the user is authenticated against Active Directory.
 
 **Method:** `API.ActiveDirectory.IsAuthenticated`
 
