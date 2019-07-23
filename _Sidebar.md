@@ -1,7 +1,7 @@
  <details>
 <summary>Installation Server API Library</summary>
 
-  * [Home](https://github.com/PC-Axis/Server-API-Library/wiki/Server-API-Library-Installation)
+  * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
 
   * [Architecture](Architecture)
   * [Requirements](Installation-Requirements)
