@@ -62,7 +62,7 @@ Open Connection to Data Base.
 ## Open Connection
 <details>
 <summary>
-Open Connection- Details  
+Open Connection - Details  
 </summary>  
 
 Open Connection to Data Base.
@@ -85,7 +85,7 @@ Open Connection to Data Base.
 ## Close Connection
 <details>
 <summary>
-Open Connection- Details  
+Open Connection - Details  
 </summary>  
 
 Close Connection to Data Base.
@@ -176,7 +176,7 @@ IsolationLevel enum - Details
 ## Reset Transaction
 <details>
 <summary>
-Reset Transaction- Details  
+Reset Transaction - Details  
 </summary>  
 
 Reset Transaction on active Data Base Connection.
@@ -212,7 +212,7 @@ Commit Transaction on active Data Base Connection.
 ## Rollback Transaction
 <details>
 <summary>
-Rollback Transaction- Details  
+Rollback Transaction - Details  
 </summary>  
 
 Rollback Transaction on active Data Base Connection.
@@ -220,6 +220,43 @@ Rollback Transaction on active Data Base Connection.
 **Method:** `API.ADO.RollbackTransaction`
 
 **Parameters:** `N/A`
+
+**Return:** `void`.
+
+</details>
+
+<hr>
+
+## Execute Non Query Procedure
+<details>
+<summary>
+Rollback Transaction - Details  
+</summary>  
+
+Execute Non Query Procedure on active Data Base Connection.
+
+**Method:** `API.ADO.ExecuteNonQueryProcedure`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`procedureName`  | String  | `xxx` | procedureName|
+|`inputParams`  | Array[ADO_inputParams]| `inputParams` | inputParams|
+|`returnParam`  | `object` |  | returnParam |
+|`outputParam`  | `object` | `ADO_outputParam` | outputParam|
+
+`returnParam`
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`name`  | `string` |  | name|
+|`value`  | `string` |  | value|
+
+`outputParam`
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`name`  | `string` |  | name|
+|`value`  | `string` |  | value|
 
 **Return:** `void`.
 
