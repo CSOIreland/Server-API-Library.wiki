@@ -47,7 +47,7 @@ Open Connection to Data Base.
 
 **Method:** `API.ADO.ADO`
 
-**Parameters:** `connectionName`
+**Parameters:** 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -70,7 +70,7 @@ Open Connection to Data Base.
 
 **Method:** `API.ADO.OpenConnection`
 
-**Parameters:** `connectionName`
+**Parameters:** 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -92,7 +92,7 @@ Close Connection to Data Base.
 
 **Method:** `API.ADO.CloseConnection`
 
-**Parameters:** `onDispose`
+**Parameters:** 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -114,7 +114,7 @@ Start Transaction on active Data Base Connection.
 
 **Method:** `API.ADO.StartTransaction`
 
-**Parameters:** `transactionIsolation`
+**Parameters:** 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
