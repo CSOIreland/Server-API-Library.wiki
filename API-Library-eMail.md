@@ -51,11 +51,8 @@ Send - Details
 
 Send an Email by using the default template. Returns `void`
 
-**Authentication:** `Anonymous` 
 
-**Privilege :** `N/A` 
-
-**Method:** `???`
+**Method:** `API.eMail.Send`
 
 **Parameters:** `N/A` 
 
