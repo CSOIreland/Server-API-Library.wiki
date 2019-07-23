@@ -8,5 +8,6 @@ Server API Library Installation
 
 Here you can find the following information about the **Server API Library**:
 
-* [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/Installation)
-* [Architecture](Architecture)
+* [Home](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
+* [Architecture](Server-API-Library-Architecture)
+* [Requirements](Server-API-Library-Installation-Requirements)
