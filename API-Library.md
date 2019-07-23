@@ -4,7 +4,7 @@
 
 Here you can find the following information about the **API**:
 
-* [Home (this page)](https://github.com/PC-Axis/PXStat/wiki/API)
+* [Home (this page)](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library)
 
 
 * #### Data
