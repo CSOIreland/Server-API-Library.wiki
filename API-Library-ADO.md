@@ -371,7 +371,7 @@ Execute Bulk Copy on active Data Base Connection.
 ## Execute Reader Procedure
 <details>
 <summary>
-Commit Transaction- Details  
+Execute Reader Procedure - Details  
 </summary>  
 
 Execute Reader Procedure on active Data Base Connection.
