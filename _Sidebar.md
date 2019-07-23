@@ -3,7 +3,7 @@
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
 
-  * [Architecture](Architecture)
+  * [Architecture](Server-API-Library-Architecture)
   * [Requirements](Installation-Requirements)
 
  </details>
