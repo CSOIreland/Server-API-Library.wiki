@@ -1,8 +1,4 @@
 [Home](Home) / [Installation](Server-API-Library-Installation)  
-Server API Library Installation
-
-
-[Home](Home) / [Installation](Installation)
 
 #### The PxStat Application Server API Library Installation presentation of Architecture, minimum Requirements.
 
