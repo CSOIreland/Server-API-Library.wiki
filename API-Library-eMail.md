@@ -7,9 +7,9 @@ API Library eMail
 ## Send
 <details>
 <summary>
-Send - Details
+Send - Details  
 Send an Email by using the default template.
-</summary>
+</summary>  
 
 Returns `void`
 
