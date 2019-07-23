@@ -131,16 +131,16 @@ IsolationLevel enum - Details
         * A different isolation level than the one specified is being used, but the level
         cannot be determined.  
 
-          `Unspecified `= -1,
+          `Unspecified` = -1,
         
         * The pending changes from more highly isolated transactions cannot be overwritten.  
 
-          `Chaos `= 16,
+          `Chaos` = 16,
         
         A dirty read is possible, meaning that no shared locks are issued and no exclusive
         locks are honored.
 
-          `ReadUncommitted `= 256,
+          `ReadUncommitted` = 256,
         
         Shared locks are held while the data is being read to avoid dirty reads, but
         the data can be changed before the end of the transaction, resulting in non-repeatable
@@ -151,7 +151,7 @@ IsolationLevel enum - Details
         * Locks are placed on all data that is used in a query, preventing other users
         from updating the data. Prevents non-repeatable reads but phantom rows are still
         possible.
-          `RepeatableRead `= 65536,
+          `RepeatableRead` = 65536,
         
         * A range lock is placed on the System.Data.DataSet, preventing other users from
         updating or inserting rows into the dataset until the transaction is complete.
@@ -162,7 +162,7 @@ IsolationLevel enum - Details
         another is modifying the same data. Indicates that from one transaction you cannot
         see changes made in other transactions, even if you requery.
 
-          `Snapshot `= 16777216
+          `Snapshot` = 16777216
 ```
 
 </details>
@@ -312,40 +312,40 @@ Execute Bulk Copy on active Data Base Connection.
 ```java script
         * Use the default values for all options.
 		
-          `Default `= 0,
+          `Default` = 0,
         
         Preserve source identity values. When not specified, identity values are assigned
         by the destination.
 		
-          `KeepIdentity `= 1,
+          `KeepIdentity` = 1,
         
         Check constraints while data is being inserted. By default, constraints are not
         checked.
 		
-          `CheckConstraints `= 2,
+          `CheckConstraints` = 2,
         
         Obtain a bulk update lock for the duration of the bulk copy operation. When not
         specified, row locks are used.
 		
-          `TableLock `= 4,
+          `TableLock` = 4,
         
         Preserve null values in the destination table regardless of the settings for
         default values. When not specified, null values are replaced by default values
         where applicable.
 		
-          `KeepNulls `= 8,
+          `KeepNulls` = 8,
         
 
         When specified, cause the server to fire the insert triggers for the rows being
         inserted into the database.
 		
-          `FireTriggers `= 16,
+          `FireTriggers` = 16,
 
         When specified, each batch of the bulk-copy operation will occur within a transaction.
         If you indicate this option and also provide a System.Data.SqlClient.SqlTransaction
         object to the constructor, an System.ArgumentException occurs.
 		
-        UseInternalTransaction = 32,
+        `UseInternalTransaction` = 32,
 
         When specified,AllowEncryptedValueModifications enables bulk copying of encrypted
         data between tables or databases, without decrypting the data. Typically, an
@@ -358,7 +358,7 @@ Execute Bulk Copy on active Data Base Connection.
         or if it is correctly encrypted using the same encryption type, algorithm and
         key as the target column.
 		
-          `AllowEncryptedValueModifications `= 64
+          `AllowEncryptedValueModifications` = 64
 ```
 
 </details>
