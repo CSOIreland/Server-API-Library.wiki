@@ -289,10 +289,10 @@ Execute Bulk Copy on active Data Base Connection.
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`destinationTableName`  | String  |  | Destination Table Name |
-|`mappings`  | Array[`SqlBulkCopyColumnMapping`]| `inputParams` | mappings |
+|`mappings`  | Array[`SqlBulkCopyColumnMapping`]| `inputParams` | Mappings |
 |`dt`  | `object` |  | `DataTable ` object|
-|`useCurrentTransaction`  | `Bool` | `false` | useCurrentTransaction |
-|`copyOptions`  | `enum` | `SqlBulkCopyOptions.Default` | useCurrentTransaction |
+|`useCurrentTransaction`  | `Bool` | `false` | Use Current Transaction |
+|`copyOptions`  | `enum` | `SqlBulkCopyOptions.Default` | Copy Options|
 
 `SqlBulkCopyColumnMapping` Parameter
 
