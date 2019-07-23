@@ -170,3 +170,57 @@ IsolationLevel enum - Details
 **Return:** `void`.
 
 </details>
+
+<hr>
+
+## Reset Transaction
+<details>
+<summary>
+Reset Transaction- Details  
+</summary>  
+
+Reset Transaction on active Data Base Connection.
+
+**Method:** `API.ADO.ResetTransaction`
+
+**Parameters:** `N/A`
+
+**Return:** `void`.
+
+</details>
+
+<hr>
+
+## Commit Transaction
+<details>
+<summary>
+Commit Transaction- Details  
+</summary>  
+
+Commit Transaction on active Data Base Connection.
+
+**Method:** `API.ADO.CommitTransaction`
+
+**Parameters:** `N/A`
+
+**Return:** `void`.
+
+</details>
+
+<hr>
+
+## Rollback Transaction
+<details>
+<summary>
+Rollback Transaction- Details  
+</summary>  
+
+Rollback Transaction on active Data Base Connection.
+
+**Method:** `API.ADO.RollbackTransaction`
+
+**Parameters:** `N/A`
+
+**Return:** `void`.
+
+</details>
