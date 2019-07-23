@@ -33,14 +33,13 @@ Configuration of JSONRPC variables at `App.config`.
 
 <hr>
 
-## ProcessRequest
+## Process Request
 <details>
 <summary>
-ProcessRequest- Details  
+Process Request- Details  
 </summary>  
 
-The JSONRPC API library. JSON-RPC is a stateless, light-weight remote procedure call (RPC) protocol.
-JSON RPC API following specifications at http://www.jsonrpc.org/specification
+The Proces sRequest executed automatically by the iHttpHandler interface.
 
 **Method:** `API.JSONRPC.ProcessRequest`
 
