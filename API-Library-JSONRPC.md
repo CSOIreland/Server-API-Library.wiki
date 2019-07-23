@@ -2,7 +2,11 @@
 
 API Library JSONRPC
 
-### The JSONRPC API library. JSON-RPC is a stateless, light-weight remote procedure call (RPC) protocol. JSON RPC API following specifications at http://www.jsonrpc.org/specification. The  API Library JSONRPC Methods list with Parameters, Return examples.
+### The JSONRPC API library. JSON-RPC is a stateless, light-weight remote procedure call (RPC) protocol. 
+* JSON RPC API following specifications at [JSON RPC Specification](http://www.jsonrpc.org/specification). 
+* [Client Making an API Request](https://github.com/CSOIreland/PxStat/wiki/Client-Making-an-API-Request)
+
+The  API Library JSONRPC Methods list with Parameters, Return examples.
 
 
 #### Configuration
@@ -29,22 +33,22 @@ Configuration of JSONRPC variables at `App.config`.
 
 <hr>
 
-## Send
+## ProcessRequest
 <details>
 <summary>
-Send - Details  
+ProcessRequest- Details  
 </summary>  
 
 The JSONRPC API library. JSON-RPC is a stateless, light-weight remote procedure call (RPC) protocol.
 JSON RPC API following specifications at http://www.jsonrpc.org/specification
 
-**Method:** `API.JSONRPC.Send`
+**Method:** `API.JSONRPC.ProcessRequest`
 
 **Parameters:** `template`
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`template`  | String  | Properties.Resources.JSONRPC |default template  |
+|`context`  | HttpContext object|  | HttpContext object|
 
 **Return:** `void`
 
