@@ -2,7 +2,8 @@
 
 API Library JSONRPC
 
-### API Library JSONRPC are used Send an JSONRPC. The  API Library JSONRPC Methods list with Parameters, Return examples.
+### The JSONRPC API library. JSON-RPC is a stateless, light-weight remote procedure call (RPC) protocol. JSON RPC API following specifications at http://www.jsonrpc.org/specification. The  API Library JSONRPC Methods list with Parameters, Return examples.
+
 
 #### Configuration
 <details>
@@ -15,29 +16,10 @@ Configuration of JSONRPC variables at `App.config`.
 ```java script
 <configuration>
 	<AppSettings>
-		<!-- JSONRPC - MAIL - Sender (it covers From and ReplyTo as well) -->
-		<add key="API_JSONRPC_MAIL_SENDER" value="" />
-		<!-- JSONRPC - SMTP - Server IP address -->
-		<add key="API_JSONRPC_SMTP_SERVER" value="" />
-		<!-- JSONRPC - SMTP - Port number -->
-		<add key="API_JSONRPC_SMTP_PORT" value="" />
-		<!-- JSONRPC - SMTP - Switch on [TRUE] or off [FALSE] the authentication -->
-		<add key="API_JSONRPC_SMTP_AUTHENTICATION" value="FALSE" />
-		<!-- JSONRPC - SMTP - Set the Username if authentication is required -->
-		<add key="API_JSONRPC_SMTP_USERNAME" value="" />
-		<!-- JSONRPC - SMTP - Set the Password if authentication is required -->
-		<add key="API_JSONRPC_SMTP_PASSWORD" value="" />
-		<!-- JSONRPC - SMTP - Switch on [TRUE] or off [FALSE] the SSL -->
-		<add key="API_JSONRPC_SMTP_SSL" value="FALSE" />
-
-		<!-- JSONRPC - TEMPLATE - Title -->
-		<add key="API_JSONRPC_TEMPLATE_TITLE" value="" />
-		<!-- JSONRPC - TEMPLATE - Sub Title -->
-		<add key="API_JSONRPC_TEMPLATE_SUBTITLE" value="" />
-		<!-- JSONRPC - TEMPLATE - Website Name -->
-		<add key="API_JSONRPC_TEMPLATE_WEBSITE_NAME" value="" />
-		<!-- JSONRPC - TEMPLATE - Website URL -->
-		<add key="API_JSONRPC_TEMPLATE_WEBSITE_URL" value="" />
+		<!-- JSONRPC - Success response (case sensitive) -->
+		<add key="API_JSONRPC_SUCCESS" value="success" />
+		<!-- JSONRPC - Windows Authentication [ANONYMOUS, WINDOWS, ANY] -->
+		<add key="API_JSONRPC_AUTHENTICATION_TYPE" value="WINDOWS" />
 	</AppSettings>
 </configuration>
 ```
@@ -53,8 +35,8 @@ Configuration of JSONRPC variables at `App.config`.
 Send - Details  
 </summary>  
 
-Send an JSONRPC by using the default template. Returns `void`
-
+The JSONRPC API library. JSON-RPC is a stateless, light-weight remote procedure call (RPC) protocol.
+JSON RPC API following specifications at http://www.jsonrpc.org/specification
 
 **Method:** `API.JSONRPC.Send`
 
