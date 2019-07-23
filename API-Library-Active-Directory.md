@@ -2,7 +2,7 @@
 
 API Library Active Directory
 
-### API Library Active Directory are used Send an Active Directory. The  API Library Active Directory Methods list with Parameters, Return examples.
+### API Library Active Directory to search User in the configured Domain. The  API Library Active Directory Methods list with Parameters, Return examples.
 
 #### Configuration
 <details>
@@ -15,29 +15,22 @@ Configuration of Active Directory variables at `App.config`.
 ```java script
 <configuration>
 	<AppSettings>
-		<!-- Active Directory - MAIL - Sender (it covers From and ReplyTo as well) -->
-		<add key="API_Active Directory_MAIL_SENDER" value="" />
-		<!-- Active Directory - SMTP - Server IP address -->
-		<add key="API_Active Directory_SMTP_SERVER" value="" />
-		<!-- Active Directory - SMTP - Port number -->
-		<add key="API_Active Directory_SMTP_PORT" value="" />
-		<!-- Active Directory - SMTP - Switch on [TRUE] or off [FALSE] the authentication -->
-		<add key="API_Active Directory_SMTP_AUTHENTICATION" value="FALSE" />
-		<!-- Active Directory - SMTP - Set the Username if authentication is required -->
-		<add key="API_Active Directory_SMTP_USERNAME" value="" />
-		<!-- Active Directory - SMTP - Set the Password if authentication is required -->
-		<add key="API_Active Directory_SMTP_PASSWORD" value="" />
-		<!-- Active Directory - SMTP - Switch on [TRUE] or off [FALSE] the SSL -->
-		<add key="API_Active Directory_SMTP_SSL" value="FALSE" />
-
-		<!-- Active Directory - TEMPLATE - Title -->
-		<add key="API_Active Directory_TEMPLATE_TITLE" value="" />
-		<!-- Active Directory - TEMPLATE - Sub Title -->
-		<add key="API_Active Directory_TEMPLATE_SUBTITLE" value="" />
-		<!-- Active Directory - TEMPLATE - Website Name -->
-		<add key="API_Active Directory_TEMPLATE_WEBSITE_NAME" value="" />
-		<!-- Active Directory - TEMPLATE - Website URL -->
-		<add key="API_Active Directory_TEMPLATE_WEBSITE_URL" value="" />
+		<!-- Active Directory - Domain -->
+		<add key="API_AD_DOMAIN" value="" />
+		<!-- Active Directory - Path -->
+		<add key="API_AD_PATH" value="" />
+		<!-- Active Directory - Username -->
+		<add key="API_AD_USERNAME" value="" />
+		<!-- Active Directory - Username -->
+		<add key="API_AD_PASSWORD" value="" />
+		<!-- Active Directory - Attribute for Username -->
+		<add key="API_AD_ATTRIBUTE_USERNAME" value="cn" />
+		<!-- Active Directory - Attribute for Email -->
+		<add key="API_AD_ATTRIBUTE_EMAIL" value="mail" />
+		<!-- Active Directory - Attribute for First Name -->
+		<add key="API_AD_ATTRIBUTE_FIRSTNAME" value="givenName" />
+		<!-- Active Directory - Attribute for Last Name -->
+		<add key="API_AD_ATTRIBUTE_LASTNAME" value="sn" />
 	</AppSettings>
 </configuration>
 ```
@@ -47,23 +40,42 @@ Configuration of Active Directory variables at `App.config`.
 
 <hr>
 
-## Send
+## Search
 <details>
 <summary>
-Send - Details  
+Search- Details  
 </summary>  
+Search for User at Active Directory in the configured Domain. Returns the Active Directory User.
 
-Send an Active Directory by using the default template. Returns `void`
-
-
-**Method:** `API.Active Directory.Send`
+**Method:** `API.ActiveDirectory.Search`
 
 **Parameters:** `template`
 
-| Name | Type | Default | Description  |
+| Name | Type | Default | Description |
 | :--- | :--- | :--- | :--- | 
-|`template`  | String  | Properties.Resources.Active Directory |default template  |
+|`username`  | String  |  |username |
 
-**Return:** `void`
+**Return:** `The Active Directory User` or `null`
+
+</details>
+
+<hr>
+
+## IsAuthenticated
+<details>
+<summary>
+IsAuthenticated- Details  
+</summary>  
+Checks if the user is authenticated against Active Directory. Returns the Active Directory User.
+
+**Method:** `API.ActiveDirectory.IsAuthenticated`
+
+**Parameters:** `template`
+
+| Name | Type | Default | Description |
+| :--- | :--- | :--- | :--- | 
+|`userPrincipal`  | String  |  |userPrincipal |
+
+**Return:** `true` or `false`
 
 </details>
