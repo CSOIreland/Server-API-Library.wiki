@@ -162,9 +162,10 @@ API Library Log - usage - Details
     
 <hr>
 
-#### API Library Log - `appender` Logging to Database
+#### API Library Log - `appender` Logging to Database ![OptionalOK](https://user-images.githubusercontent.com/5030226/61723455-16a8b200-ad64-11e9-8f49-064667843fe7.png)
+
 API Library Log Logging event can be written to Database as optional see Configuration of Log variables at `App.config` section `<appender name="AdoNetAppender" type="log4net.Appender.AdoNetAppender">`. 
-To use this `appender` configuration is required to run script on database as listed below:
+To use this `appender` configuration is required to run script on database to create `TD_LOGGING` table as listed below:
 
 ```SQL
 CREATE TABLE [dbo].[TD_LOGGING](
