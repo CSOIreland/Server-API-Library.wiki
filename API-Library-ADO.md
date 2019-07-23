@@ -241,7 +241,7 @@ Execute Non Query Procedure on active Data Base Connection.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`procedureName`  | String  | `xxx` | Procedure Name|
+|`procedureName`  | String  |  | Procedure Name|
 |`inputParams`  | Array[`ADO_inputParams`]| `inputParams` | Input Params|
 |`returnParam`  | `object` |  | Return Param |
 |`outputParam`  | `object` | `ADO_outputParam` | Output Param|
@@ -288,13 +288,22 @@ Execute Bulk Copy on active Data Base Connection.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`destinationTableName`  | String  | `xxx` | Destination Table Name |
+|`destinationTableName`  | String  |  | Destination Table Name |
 |`mappings`  | Array[`SqlBulkCopyColumnMapping`]| `inputParams` | mappings |
-|`dt`  | `object` |  | DataTable |
-|`useCurrentTransaction`  | `Bool` | `ADO_outputParam` | useCurrentTransaction |
-|`useCurrentTransaction`  | `Bool` | `ADO_outputParam` | useCurrentTransaction |
-|`useCurrentTransaction`  | `Bool` | `ADO_outputParam` | useCurrentTransaction |
-|`useCurrentTransaction`  | `Bool` | `ADO_outputParam` | useCurrentTransaction |
+|`dt`  | `object` |  | `DataTable ` object|
+|`useCurrentTransaction`  | `Bool` | `false` | useCurrentTransaction |
+|`copyOptions`  | `enum` | `SqlBulkCopyOptions.Default` | useCurrentTransaction |
+|`useCurrentTransaction`  | `` | `ADO_outputParam` | useCurrentTransaction |
+
+`SqlBulkCopyColumnMapping`
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`DestinationColumn`  | `string` |  | DestinationColumn|
+|`DestinationOrdinal`  | `int` |  | DestinationOrdinal|
+|`SourceColumn`  | `int` |  | SourceColumn|
+|`SourceOrdinal`  | `string` |  | SourceOrdinal|
+
 
 **Return:** `void`.
 
