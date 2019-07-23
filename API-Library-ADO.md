@@ -38,9 +38,10 @@ Configuration of ADO variables at `App.config`.
 ## ADO
 <details>
 <summary>
-Send - Details  
+ADO - Details  
 </summary>  
 
+API Library ADO handle SQL Server
 Open Connection to Data Base.
 
 
@@ -52,6 +53,29 @@ Open Connection to Data Base.
 | :--- | :--- | :--- | :--- | 
 |`connectionName`  | String  | `API_ADO_DEFAULT_CONNECTION` | default Connection  |
 
-**Return:** Open Connection to Data Base.
+**Return:** Access to SQL Server.
+
+</details>
+
+<hr>
+
+## Open Connection
+<details>
+<summary>
+Open Connection- Details  
+</summary>  
+
+Open Connection to Data Base.
+
+
+**Method:** `API.ADO.OpenConnection`
+
+**Parameters:** `connectionName`
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`connectionName`  | String  | `API_ADO_DEFAULT_CONNECTION` | default Connection  |
+
+**Return:** `void`.
 
 </details>
