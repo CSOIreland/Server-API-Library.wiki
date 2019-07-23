@@ -241,10 +241,10 @@ Execute Non Query Procedure on active Data Base Connection.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`procedureName`  | String  | `xxx` | procedureName|
-|`inputParams`  | Array[ADO_inputParams]| `inputParams` | inputParams|
-|`returnParam`  | `object` |  | returnParam |
-|`outputParam`  | `object` | `ADO_outputParam` | outputParam|
+|`procedureName`  | String  | `xxx` | Procedure Name|
+|`inputParams`  | Array[`ADO_inputParams`]| `inputParams` | Input Params|
+|`returnParam`  | `object` |  | Return Param |
+|`outputParam`  | `object` | `ADO_outputParam` | Output Param|
 
 `ADO_inputParams`
 
@@ -267,6 +267,34 @@ Execute Non Query Procedure on active Data Base Connection.
 | :--- | :--- | :--- | :--- | 
 |`name`  | `string` |  | name|
 |`value`  | `string` |  | value|
+
+**Return:** `void`.
+
+</details>
+
+<hr>
+
+## Execute Bulk Copy
+<details>
+<summary>
+Execute Bulk Copy - Details  
+</summary>  
+
+Execute Bulk Copy on active Data Base Connection.
+
+**Method:** `API.ADO.ExecuteBulkCopy`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`destinationTableName`  | String  | `xxx` | Destination Table Name |
+|`mappings`  | Array[`SqlBulkCopyColumnMapping`]| `inputParams` | mappings |
+|`dt`  | `object` |  | DataTable |
+|`useCurrentTransaction`  | `Bool` | `ADO_outputParam` | useCurrentTransaction |
+|`useCurrentTransaction`  | `Bool` | `ADO_outputParam` | useCurrentTransaction |
+|`useCurrentTransaction`  | `Bool` | `ADO_outputParam` | useCurrentTransaction |
+|`useCurrentTransaction`  | `Bool` | `ADO_outputParam` | useCurrentTransaction |
 
 **Return:** `void`.
 
