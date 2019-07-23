@@ -1,4 +1,4 @@
-[Home](Home) / [API](API-Library-Template)
+[Home](Home) / [API Library Template](API-Library-Template)
 
 ### The PxStat Application API Library Template available method list with Parameters, Return examples. 
 Here you can find the following information about the **API Library Template**:
