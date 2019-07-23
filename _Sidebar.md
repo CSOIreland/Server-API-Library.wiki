@@ -1,7 +1,7 @@
  <details>
 <summary>Installation Server API Library</summary>
 
-  * [Home](https://github.com/PC-Axis/PXStat/wiki/Installation)
+  * [Home](https://github.com/PC-Axis/Server-API-Library/wiki/Installation)
 
   * [Architecture](Architecture)
   * [Requirements](Installation-Requirements)
