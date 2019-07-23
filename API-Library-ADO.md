@@ -79,3 +79,94 @@ Open Connection to Data Base.
 **Return:** `void`.
 
 </details>
+
+<hr>
+
+## Close Connection
+<details>
+<summary>
+Open Connection- Details  
+</summary>  
+
+Close Connection to Data Base.
+
+**Method:** `API.ADO.CloseConnection`
+
+**Parameters:** `onDispose`
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`onDispose`  | Bool | `false` | default Connection  |
+
+**Return:** `void`.
+
+</details>
+
+<hr>
+
+## Start Transaction
+<details>
+<summary>
+Start Transaction - Details  
+</summary>  
+
+Start Transaction on active Data Base Connection.
+
+**Method:** `API.ADO.StartTransaction`
+
+**Parameters:** `transactionIsolation`
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`transactionIsolation`  | IsolationLevel| `IsolationLevel.Snapshot` | Isolation Level  |
+
+
+<details>
+<summary>
+IsolationLevel enum - Details  
+</summary>  
+
+```java script
+
+        * A different isolation level than the one specified is being used, but the level
+        cannot be determined.  
+
+          `Unspecified `= -1,
+        
+        * The pending changes from more highly isolated transactions cannot be overwritten.  
+
+          `Chaos `= 16,
+        
+        A dirty read is possible, meaning that no shared locks are issued and no exclusive
+        locks are honored.
+
+          `ReadUncommitted `= 256,
+        
+        Shared locks are held while the data is being read to avoid dirty reads, but
+        the data can be changed before the end of the transaction, resulting in non-repeatable
+        reads or phantom data.
+
+          `ReadCommitted `= 4096,
+        
+        * Locks are placed on all data that is used in a query, preventing other users
+        from updating the data. Prevents non-repeatable reads but phantom rows are still
+        possible.
+          `RepeatableRead `= 65536,
+        
+        * A range lock is placed on the System.Data.DataSet, preventing other users from
+        updating or inserting rows into the dataset until the transaction is complete.
+
+          `Serializable `= 1048576,
+        
+        * Reduces blocking by storing a version of data that one application can read while
+        another is modifying the same data. Indicates that from one transaction you cannot
+        see changes made in other transactions, even if you requery.
+
+          `Snapshot `= 16777216
+```
+
+</details>
+
+**Return:** `void`.
+
+</details>
