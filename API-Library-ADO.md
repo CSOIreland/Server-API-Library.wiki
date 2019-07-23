@@ -304,6 +304,64 @@ Execute Bulk Copy on active Data Base Connection.
 |`SourceColumn`  | `int` |  | SourceColumn|
 |`SourceOrdinal`  | `string` |  | SourceOrdinal|
 
+<details>
+<summary>
+`SqlBulkCopyOptions` enum - Details  
+</summary>  
+
+```java script
+        * Use the default values for all options.
+		
+          `Default `= 0,
+        
+        Preserve source identity values. When not specified, identity values are assigned
+        by the destination.
+		
+          `KeepIdentity `= 1,
+        
+        Check constraints while data is being inserted. By default, constraints are not
+        checked.
+		
+          `CheckConstraints `= 2,
+        
+        Obtain a bulk update lock for the duration of the bulk copy operation. When not
+        specified, row locks are used.
+		
+          `TableLock `= 4,
+        
+        Preserve null values in the destination table regardless of the settings for
+        default values. When not specified, null values are replaced by default values
+        where applicable.
+		
+          `KeepNulls `= 8,
+        
+
+        When specified, cause the server to fire the insert triggers for the rows being
+        inserted into the database.
+		
+          `FireTriggers `= 16,
+
+        When specified, each batch of the bulk-copy operation will occur within a transaction.
+        If you indicate this option and also provide a System.Data.SqlClient.SqlTransaction
+        object to the constructor, an System.ArgumentException occurs.
+		
+        UseInternalTransaction = 32,
+
+        When specified,AllowEncryptedValueModifications enables bulk copying of encrypted
+        data between tables or databases, without decrypting the data. Typically, an
+        application would select data from encrypted columns from one table without decrypting
+        the data (the app would connect to the database with the column encryption setting
+        keyword set to disabled) and then would use this option to bulk insert the data,
+        which is still encrypted. For more information, see Always Encrypted.Use caution
+        when specifying AllowEncryptedValueModifications as this may lead to corrupting
+        the database because the driver does not check if the data is indeed encrypted,
+        or if it is correctly encrypted using the same encryption type, algorithm and
+        key as the target column.
+		
+          `AllowEncryptedValueModifications `= 64
+```
+
+</details>
 
 **Return:** `void`.
 
