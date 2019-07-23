@@ -11,7 +11,7 @@
 <details>
  <summary>Server API Library</summary>
 
-  * [Home](https://github.com/PC-Axis/PXStat/wiki/API)
+  * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library)
 
 * Data
   * [Cube](https://github.com/PC-Axis/PxStat/wiki/API-Cube)
