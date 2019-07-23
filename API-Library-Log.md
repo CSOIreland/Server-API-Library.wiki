@@ -188,23 +188,23 @@ GO
 
 <hr>
 
-## Send
+## Instance
 <details>
 <summary>
-Send - Details  
+Instance - Details  
 </summary>  
 
 Send an Log by using the default template. Returns `void`
 
 
-**Method:** `API.Log.Send`
+**Method:** `API.Log.Instance`
 
-**Parameters:** `template`
+**Parameters:** `N/A`
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`template`  | String  | Properties.Resources.Log |default template  |
 
-**Return:** `void`
+**Return:** `ILog`
 
 </details>
