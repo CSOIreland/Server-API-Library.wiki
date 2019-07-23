@@ -293,9 +293,8 @@ Execute Bulk Copy on active Data Base Connection.
 |`dt`  | `object` |  | `DataTable ` object|
 |`useCurrentTransaction`  | `Bool` | `false` | useCurrentTransaction |
 |`copyOptions`  | `enum` | `SqlBulkCopyOptions.Default` | useCurrentTransaction |
-|`useCurrentTransaction`  | `` | `ADO_outputParam` | useCurrentTransaction |
 
-`SqlBulkCopyColumnMapping`
+`SqlBulkCopyColumnMapping` Parameter
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
@@ -306,7 +305,7 @@ Execute Bulk Copy on active Data Base Connection.
 
 <details>
 <summary>
-`SqlBulkCopyOptions` enum - Details  
+`SqlBulkCopyOptions` enum Parameter - Details  
 </summary>  
 
 ```java script
