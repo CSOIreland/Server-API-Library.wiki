@@ -298,10 +298,10 @@ Execute Bulk Copy on active Data Base Connection.
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`DestinationColumn`  | `string` |  | DestinationColumn|
-|`DestinationOrdinal`  | `int` |  | DestinationOrdinal|
-|`SourceColumn`  | `int` |  | SourceColumn|
-|`SourceOrdinal`  | `string` |  | SourceOrdinal|
+|`DestinationColumn`  | `string` |  | Destination Column|
+|`DestinationOrdinal`  | `int` |  | Destination Ordinal|
+|`SourceColumn`  | `int` |  | Source Column|
+|`SourceOrdinal`  | `string` |  | Source Ordinal|
 
 <details>
 <summary>
@@ -361,6 +361,64 @@ Execute Bulk Copy on active Data Base Connection.
 ```
 
 </details>
+
+**Return:** `void`.
+
+</details>
+
+<hr>
+
+## Execute Reader Procedure
+<details>
+<summary>
+Commit Transaction- Details  
+</summary>  
+
+Execute Reader Procedure on active Data Base Connection.
+
+**Method:** `API.ADO.ExecuteReaderProcedure`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`destinationTableName`  | String  |  | Destination Table Name |
+|`procedureName`  | `String` |  | Procedure Name|
+|`inputParams`  | Array[`ADO_inputParams`]|  | Input Params|
+
+`ADO_inputParams` Parameter
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`name`  | `string` |  | name|
+|`value`  | `dynamic` |  | value|
+|`typeName`  | `string` |  | typeName|
+
+**Return:** `ADO_readerOutput` object.
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`hasData`  | bool|  | hasData |
+|`sizeInByte`  | `int` |  | sizeInByte|
+|`timeInSec`  | `float` |  | timeInSec|
+|`meta`  | Array[`dynamic`]|  | meta object|
+|`data`  | Array[`dynamic`]|  | data object|
+
+</details>
+
+<hr>
+
+## Dispose
+<details>
+<summary>
+Dispose - Details  
+</summary>  
+
+Dispose all resources and close Data Base Connection.
+
+**Method:** `API.ADO.RollbackTransaction`
+
+**Parameters:** `N/A`
 
 **Return:** `void`.
 
