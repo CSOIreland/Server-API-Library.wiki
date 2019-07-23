@@ -8,12 +8,9 @@ API Library eMail
 <details>
 <summary>
 Send - Details  
-
-Send an Email by using the default template.
-
 </summary>  
 
-Returns `void`
+Send an Email by using the default template. Returns `void`
 
 **Authentication:** `Anonymous` 
 
