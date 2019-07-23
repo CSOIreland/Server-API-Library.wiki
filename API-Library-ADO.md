@@ -416,7 +416,7 @@ Dispose - Details
 
 Dispose all resources and close Data Base Connection.
 
-**Method:** `API.ADO.RollbackTransaction`
+**Method:** `API.ADO.Dispose`
 
 **Parameters:** `N/A`
 
