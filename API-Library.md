@@ -6,6 +6,6 @@ Here you can find the following information about the **API Library**:
 * [Home (this page)](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library)
 
 
-* #### Data
+* #### eMail
 
-  * [Cube](https://github.com/PC-Axis/PxStat/wiki/API-Cube)
+  * [eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail)
