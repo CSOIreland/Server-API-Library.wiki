@@ -5,4 +5,4 @@ The Server API Library Solution need to be compile and use as reference at The P
 
 Here you can find the following information about the **Server API Library**:
 
-* [Home](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
+* [Home (this page)](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
