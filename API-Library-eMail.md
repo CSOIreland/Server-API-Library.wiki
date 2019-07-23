@@ -56,6 +56,10 @@ Send an Email by using the default template. Returns `void`
 
 **Parameters:** `N/A` 
 
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`template`  | String  | Properties.Resources.eMail |default template  |
+
 **Return:** `void`
 
 </details>
