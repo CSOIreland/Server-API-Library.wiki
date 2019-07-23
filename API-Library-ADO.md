@@ -246,13 +246,23 @@ Execute Non Query Procedure on active Data Base Connection.
 |`returnParam`  | `object` |  | returnParam |
 |`outputParam`  | `object` | `ADO_outputParam` | outputParam|
 
+`ADO_inputParams`
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`name`  | `string` |  | name|
+|`value`  | `dynamic` |  | value|
+|`typeName`  | `string` |  | typeName|
+
 `returnParam`
+
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`name`  | `string` |  | name|
 |`value`  | `string` |  | value|
 
 `outputParam`
+
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
 |`name`  | `string` |  | name|
