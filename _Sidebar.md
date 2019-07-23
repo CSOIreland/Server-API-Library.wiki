@@ -13,11 +13,8 @@
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library)
 
-* eMail
   * [eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail)
 
-* Active Directory
-
-  * [Alert](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Active-Directory)
+  * [Active-Directory](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Active-Directory)
 
 </details>
