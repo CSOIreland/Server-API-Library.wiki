@@ -13,6 +13,8 @@ Configuration- Details
 Configuration of Email variables at `App.config`.
 
 ```java script
+<configuration>
+	<AppSettings>
 		<!-- EMAIL - MAIL - Sender (it covers From and ReplyTo as well) -->
 		<add key="API_EMAIL_MAIL_SENDER" value="" />
 		<!-- EMAIL - SMTP - Server IP address -->
@@ -36,6 +38,8 @@ Configuration of Email variables at `App.config`.
 		<add key="API_EMAIL_TEMPLATE_WEBSITE_NAME" value="" />
 		<!-- EMAIL - TEMPLATE - Website URL -->
 		<add key="API_EMAIL_TEMPLATE_WEBSITE_URL" value="" />
+	</AppSettings>
+</configuration>
 ```
 
 </details>
@@ -54,7 +58,7 @@ Send an Email by using the default template. Returns `void`
 
 **Method:** `API.eMail.Send`
 
-**Parameters:** `N/A`  (default template)
+**Parameters:** `template`
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
