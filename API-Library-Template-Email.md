@@ -1,4 +1,4 @@
-[Home](Home) / [API Library Template](API-Library-Template) / [eMail](API-Library-Template-Email)
+[Home](Home) / [API Library Template](API-Library-Template) / [eMail Template](API-Library-Template-Email)
 
 ### **eMail.cs** sample Class Template.
 
