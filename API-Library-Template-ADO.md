@@ -1,4 +1,4 @@
-[Home](Home) / [API Library Template](API-Library-Template) / [ADO](API-Library-Template-ADO)
+[Home](Home) / [API Library Template](API-Library-Template) / [ADO Template](API-Library-Template-ADO)
 
 ### **ADO.cs** (Active Data Object) sample Class Template.
 
