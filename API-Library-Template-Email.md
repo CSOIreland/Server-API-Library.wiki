@@ -4,3 +4,5 @@
 
 ## Summary
 ### **eMail** are used Send an Email.
+
+[API Library eMail documentation](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail)
