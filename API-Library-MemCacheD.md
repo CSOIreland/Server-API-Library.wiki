@@ -117,12 +117,41 @@ Store_BSO - Details
         C_CAS_DATA_CUBE_READ_COLLECTION = "PxStat.Data.Cube_API.ReadCollection";
 ```
 
+**Return:** `Bool`
+
 **Code usage C# example:** 
 
 ```C#
 MemCacheD.Store_BSO<dynamic>("PxStat.Data", "Cube_API", "ReadCollection", theCubeDTO, theResponse.data, new DateTime(), Resources.Constants.C_CAS_DATA_CUBE_READ_COLLECTION);
 ```
 
-**Return:** `Bool`
+</details>
+
+<hr>
+
+## Cas Repository Flush
+<details>
+<summary>
+Cas Repository Flush - Details  
+</summary>  
+
+Remove all the cached records stored into a Cas Repository. Returns `void`
+
+
+**Method:** `API.MemCacheD.CasRepositoryFlush`
+
+**Parameters:**
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`repository`  | String  |  |repository  |
+
+**Return:** `void`
+
+**Code usage C# example:** 
+
+```C#
+MemCacheD.CasRepositoryFlush(Resources.Constants.C_CAS_DATA_COMPARE_READ_ADDITION + latestRelease.RlsCode);
+```
 
 </details>
