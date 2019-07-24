@@ -155,3 +155,45 @@ MemCacheD.CasRepositoryFlush(Resources.Constants.C_CAS_DATA_COMPARE_READ_ADDITIO
 ```
 
 </details>
+
+<hr>
+
+## Get_ADO
+<details>
+<summary>
+Get_ADO - Details  
+</summary>  
+
+`Get_ADO` get in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). Returns `MemCachedD_Value`.
+
+**Method:** `API.MemCacheD.Get_ADO`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`nameSpace`  | String  | |Name Space  |
+|`procedureName`  | String  | |Procedure Name|
+|`inputParams`  | Array [`ADO_inputParams`]| |Input Params Object|
+
+`ADO_inputParams` - Parameter
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`name`  | `string` |  | name|
+|`value`  | `dynamic` |  | value|
+|`typeName`  | `string` |  | typeName|
+
+**Return:** `MemCachedD_Value` Object.
+
+**`MemCachedD_Value`:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`datetime`  | DateTime | new DateTime.Now | Date Time Now |
+|`expiresAt`  | DateTime | new DateTime(0) |Expires At Date Time |
+|`validFor`  | TimeSpan| new TimeSpan(0) | Valid For Time Period |
+|`hasData`  | Bool| false|Has Data Indicator|
+|`data`  | dynamic| null| Data|
+
+</details>
