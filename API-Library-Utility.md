@@ -24,3 +24,26 @@ Generate the MD5 hash of the input parameter. Returns `String`
 **Return:** `String`
 
 </details>
+
+<hr>
+
+## GetSHA256
+<details>
+<summary>
+GetSHA256 - Details  
+</summary>  
+
+Geberate the SHA256 hash of the input parameter. Returns `String`
+
+
+**Method:** `API.Utility.GetSHA256`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`input`  | String  |  | Input String  |
+
+**Return:** `String`
+
+</details>
