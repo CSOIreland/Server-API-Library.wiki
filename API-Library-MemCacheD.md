@@ -197,3 +197,49 @@ Get_ADO - Details
 |`data`  | dynamic| null| Data|
 
 </details>
+
+## Get_BSO
+<details>
+<summary>
+Get_BSO - Details  
+</summary>  
+
+`Get_BSO` get in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of service calls (BSO). Returns `MemCachedD_Value`.
+
+**Method:** `API.MemCacheD.Get_BSO`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`nameSpace`  | String  | |Name Space  |
+|`procedureName`  | String  | |Procedure Name|
+|`inputParams`  | Array [`ADO_inputParams`]| |Input Params Object|
+
+`ADO_inputParams` - Parameter
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`name`  | `string` |  | name|
+|`value`  | `dynamic` |  | value|
+|`typeName`  | `string` |  | typeName|
+
+**Return:** `MemCachedD_Value` Object.
+
+**`MemCachedD_Value`:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`datetime`  | DateTime | new DateTime.Now | Date Time Now |
+|`expiresAt`  | DateTime | new DateTime(0) |Expires At Date Time |
+|`validFor`  | TimeSpan| new TimeSpan(0) | Valid For Time Period |
+|`hasData`  | Bool| false|Has Data Indicator|
+|`data`  | dynamic| null| Data|
+
+**Code usage C# example:** 
+
+```C#
+MemCachedD_Value cache = MemCacheD.Get_BSO<dynamic>("PxStat.Data", "Cube_API", "ReadDataset", DTO);
+```
+
+</details>
