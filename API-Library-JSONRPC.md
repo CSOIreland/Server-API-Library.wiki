@@ -43,7 +43,7 @@ The Proces sRequest executed automatically by the iHttpHandler interface.
 
 **Method:** `API.JSONRPC.ProcessRequest`
 
-**Parameters:** `template`
+**Parameters:** 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
