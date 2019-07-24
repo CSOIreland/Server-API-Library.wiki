@@ -3,4 +3,4 @@
 ### **Memcached.cs** sample Class Template.
 
 ## Summary
-PxStat uses Memcached as a caching system. See https://memcached.org/ for details. 
+PxStat uses Memcached as a caching system.
