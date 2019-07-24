@@ -47,3 +47,73 @@ Geberate the SHA256 hash of the input parameter. Returns `String`
 **Return:** `String`
 
 </details>
+
+<hr>
+
+## JsonSerialize_IgnoreLoopingReference
+<details>
+<summary>
+JsonSerialize_IgnoreLoopingReference - Details  
+</summary>  
+
+Serialize to JSON ignoring looping references. Returns JSON `String`
+
+
+**Method:** `API.Utility.JsonSerialize_IgnoreLoopingReference`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`input`  | dynamic|  | Input dynamic|
+
+**Return:** JSON `String`
+
+</details>
+
+<hr>
+
+## JsonDeserialize_IgnoreLoopingReference
+<details>
+<summary>
+JsonDeserialize_IgnoreLoopingReference - Details  
+</summary>  
+
+Deserialize from JSON ignoring looping references. Returns `dynamic`
+
+
+**Method:** `API.Utility.JsonDeserialize_IgnoreLoopingReference`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`input`  | String  |  | Input String  |
+
+**Return:** `dynamic`
+
+</details>
+
+<hr>
+
+## GetCustomConfig
+<details>
+<summary>
+GetCustomConfig - Details  
+</summary>  
+
+Get the value from a custom config by sectionName and key. Returns `String`
+
+
+**Method:** `API.Utility.GetCustomConfig`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`sectionName`  | String  |  | Configuration Section Name|
+|`key`  | String  |  | Configuration key|
+
+**Return:** `String`
+
+</details>
