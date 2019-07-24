@@ -49,7 +49,7 @@ Search for User at Active Directory in the configured Domain. Returns the Active
 
 **Method:** `API.ActiveDirectory.Search`
 
-**Parameters:** `template`
+**Parameters:** 
 
 | Name | Type | Default | Description |
 | :--- | :--- | :--- | :--- | 
