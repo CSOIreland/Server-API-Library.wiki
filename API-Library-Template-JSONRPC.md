@@ -1,4 +1,4 @@
-[Home](Home) / [API Library Template](API-Library-Template) / [JSONRPC](API-Library-Template-JSONRPC)
+[Home](Home) / [API Library Template](API-Library-Template) / [JSONRPC Template](API-Library-Template-JSONRPC)
 
 ### **JSONRPC.cs** sample Class Template.
 
