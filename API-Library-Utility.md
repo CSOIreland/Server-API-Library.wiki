@@ -117,3 +117,26 @@ Get the value from a custom config by sectionName and key. Returns `String`
 **Return:** `String`
 
 </details>
+
+<hr>
+
+## DecodeBase64ToUTF8
+<details>
+<summary>
+DecodeBase64ToUTF8 - Details  
+</summary>  
+
+Decode a base64 data into an UTF8 string. Returns `String`
+
+
+**Method:** `API.Utility.DecodeBase64ToUTF8`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`data`  | String  |  | Data String  |
+
+**Return:** `String`
+
+</details>
