@@ -310,3 +310,21 @@ MemCacheD.Remove_BSO<dynamic>("PxStat.Security", "Account_API", "ReadCurrentAcce
 </details>
 
 <hr>
+
+## FlushAll
+<details>
+<summary>
+FlushAll - Details  
+</summary>  
+
+`FlushAll` remove all in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of Data base and service calls (ADO, BSO). Returns `void`.
+
+**Method:** `API.MemCacheD.FlushAll`
+
+**Parameters:** `N/A`
+
+| Name | Type | Default | Description  |
+
+**Return:** `void`.
+
+</details>
