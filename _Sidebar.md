@@ -35,7 +35,7 @@
 
   * Resources
 
-     * [eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-eMail)
-     * [Error](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-Error)
+     * [eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-Resources-eMail)
+     * [Error](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-Resources-Error)
 
 </details>
