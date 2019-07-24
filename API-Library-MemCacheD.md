@@ -26,6 +26,15 @@ Configuration of MemCacheD variables at `App.config`.
 		<!-- MemCacheD - Salsa code to isolate the cache records form other applications or environments -->
 		<add key="API_MEMCACHED_SALSA" value="subdomain.domain.extension" />		
 	</AppSettings>
+	<enyim.com>
+		<memcached protocol="Binary">
+			<servers>
+				<!-- N.B. Make sure you use the same ordering of nodes in every configuration you have -->
+				<add address="" port="11211" />
+			</servers>
+			<socketPool minPoolSize="10" maxPoolSize="20" connectionTimeout="00:00:10" deadTimeout="00:00:10" />
+		</memcached>
+	</enyim.com>
 </configuration>
 ```
 
