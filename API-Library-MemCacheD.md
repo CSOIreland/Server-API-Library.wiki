@@ -40,13 +40,12 @@ Configuration of MemCacheD variables at `App.config`.
 
 </details>
 
-
 <hr>
 
 ## Store_ADO
 <details>
 <summary>
-Store_ADO- Details  
+Store_ADO - Details  
 </summary>  
 
 `Store_ADO` is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). Returns `Bool`.
@@ -72,6 +71,57 @@ Store_ADO- Details
 |`name`  | `string` |  | name|
 |`value`  | `dynamic` |  | value|
 |`typeName`  | `string` |  | typeName|
+
+**Return:** `Bool`
+
+</details>
+
+<hr>
+
+## Store_BSO
+<details>
+<summary>
+Store_BSO - Details  
+</summary>  
+
+`Store_BSO` is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of dervice calls (BSO). Returns `Bool`.
+
+**Method:** `API.MemCacheD.Store_BSO`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`nameSpace`  | String  | |Name Space  |
+|`className`  | String  | |Class Name |
+|`methodName`  | String  | |Method Name|
+|`inputDTO`  | dynamic| |inputDTO|
+|`data`  | T| |data|
+|`expiresAt`  | DateTime | new DateTime(0) |Expires At Date Time |
+|`validFor`  | TimeSpan| new TimeSpan(0) | Valid For Time Period |
+|`repository`  | String  | null| Repository|
+
+**Repository constans definition at `PxStat` => \Resources\Constants.cs:** 
+
+```java script
+        C_CAS_NAVIGATION_READ = "PxStat.System.Navigation.Navigation_API.Read";
+        C_CAS_NAVIGATION_SEARCH = "PxStat.System.Navigation.Navigation_API.Search";
+        C_CAS_DATA_CUBE_READ_DATASET = "PxStat.Data.Cube_API.ReadDataset";
+        C_CAS_DATA_COMPARE_READ_AMENDMENT = "PxStat.Data.Compare_API.ReadAmendment";
+        C_CAS_DATA_COMPARE_READ_DELETION = "PxStat.Data.Compare_API.ReadDeletion";
+        C_CAS_DATA_COMPARE_READ_ADDITION = "PxStat.Data.Compare_API.ReadAddition";
+        C_CAS_DATA_COMPARE_READ_PREVIOUS_RELEASE = "PxStat.Data.Compare_API.ReadPreviousRelease";
+        C_CAS_DATA_CUBE_READ_METADATA = "PxStat.Data.Cube_API.ReadMetadata";
+        C_CAS_DATA_READ_PRE_DATASET = "PxStat.Data.Cube_API.ReadPreDataset";
+        C_CAS_DATA_READ_PRE_METADATA = "PxStat.Data.Cube_API.ReadPreMetadata";
+        C_CAS_DATA_CUBE_READ_COLLECTION = "PxStat.Data.Cube_API.ReadCollection";
+```
+
+**Code usage C# example:** 
+
+```C#
+MemCacheD.Store_BSO<dynamic>("PxStat.Data", "Cube_API", "ReadCollection", theCubeDTO, theResponse.data, new DateTime(), Resources.Constants.C_CAS_DATA_CUBE_READ_COLLECTION);
+```
 
 **Return:** `Bool`
 
