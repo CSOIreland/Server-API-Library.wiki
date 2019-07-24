@@ -321,8 +321,6 @@ FlushAll - Details
 
 **Parameters:** `N/A`
 
-| Name | Type | Default | Description  |
-
 **Return:** `void`.
 
 </details>
