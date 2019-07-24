@@ -1,7 +1,5 @@
 [Home](Home) / [API Library](API-Library) / [ReCAPTCHA](API-Library-ReCAPTCHA)
 
-API Library ReCAPTCHA
-
 ### API Library ReCAPTCHA handle the Google ReCaptcha to validate human inputs in forms. The  API Library ReCAPTCHA Methods list with Parameters, Return examples.
 
 #### Configuration
