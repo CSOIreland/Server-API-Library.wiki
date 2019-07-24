@@ -1,6 +1,6 @@
 [Home](Home) / [API Library Template](API-Library-Template)
 
-### The PxStat Application API Library Template available method list with Parameters, Return examples. 
+### The PxStat Application _Server API Library Template_ available method list with Parameters, Return examples. 
 Here you can find the following information about the **API Library Template**:
 
 * [Home (this page)](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template)
