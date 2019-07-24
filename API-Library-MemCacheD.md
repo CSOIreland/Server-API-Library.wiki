@@ -1,7 +1,5 @@
 [Home](Home) / [API Library](API-Library) / [MemCacheD](API-Library-MemCacheD)
 
-API Library MemCacheD
-
 ### API Library MemCacheD handling Memory Cache based on the Enyim client. The  API Library MemCacheD Methods list with Parameters, Return examples.
 
 * MemCacheD following specifications at [MemCacheD Specification](https://memcached.org/).
