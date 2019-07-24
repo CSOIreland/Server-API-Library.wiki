@@ -70,7 +70,7 @@ Checks if the user is authenticated against Active Directory.
 
 **Method:** `API.ActiveDirectory.IsAuthenticated`
 
-**Parameters:** `template`
+**Parameters:** 
 
 | Name | Type | Default | Description |
 | :--- | :--- | :--- | :--- | 
