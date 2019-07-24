@@ -15,7 +15,7 @@ Generate the MD5 hash of the input parameter. Returns `String`
 
 **Method:** `API.Utility.GetMD5`
 
-**Parameters:** `template`
+**Parameters:** 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
