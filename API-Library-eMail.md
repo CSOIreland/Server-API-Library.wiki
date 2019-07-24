@@ -58,7 +58,7 @@ Send an Email by using the default template. Returns `void`
 
 **Method:** `API.eMail.Send`
 
-**Parameters:** `template`
+**Parameters:** 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
