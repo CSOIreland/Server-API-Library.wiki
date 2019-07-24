@@ -50,11 +50,19 @@ Store_ADO- Details
 | :--- | :--- | :--- | :--- | 
 |`nameSpace`  | String  | |Name Space  |
 |`procedureName`  | String  | |Procedure Name|
-|`inputParams`  | Array [`ADO_inputParams`]| |Input Params|
+|`inputParams`  | Array [`ADO_inputParams`]| |Input Params Object|
 |`data`  | dynamic | |data|
-|`expiresAt`  | DateTime |  |expiresAt|
+|`expiresAt`  | DateTime | new DateTime(0) |Expires At Date Time |
 |`validFor`  | TimeSpan| new TimeSpan(0) | Valid For Time Period |
 |`repository`  | String  | null| Repository|
+
+`ADO_inputParams` - Parameter
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`name`  | `string` |  | name|
+|`value`  | `dynamic` |  | value|
+|`typeName`  | `string` |  | typeName|
 
 **Return:** `Bool`
 
