@@ -4,6 +4,10 @@ API Library MemCacheD
 
 ### API Library MemCacheD handling Memory Cache based on the Enyim client. The  API Library MemCacheD Methods list with Parameters, Return examples.
 
+* MemCacheD following specifications at [MemCacheD Specification](https://memcached.org/).
+* [GitHub Enyim Memcached](https://github.com/enyim/EnyimMemcached)
+* [GitHub Enyim Memcached Wiki](https://github.com/enyim/EnyimMemcached/wiki)
+
 #### Configuration
 <details>
 <summary>
@@ -30,23 +34,28 @@ Configuration of MemCacheD variables at `App.config`.
 
 <hr>
 
-## Send
+## Store_ADO
 <details>
 <summary>
-Send - Details  
+Store_ADO- Details  
 </summary>  
 
-Handling MemCacheD based on the Enyim client. Returns `void`
+`Store_ADO` is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). Returns `Bool`.
 
+**Method:** `API.MemCacheD.Store_ADO`
 
-**Method:** `API.MemCacheD.Send`
-
-**Parameters:** `template`
+**Parameters:** 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`template`  | String  | Properties.Resources.MemCacheD |default template  |
+|`nameSpace`  | String  | |Name Space  |
+|`procedureName`  | String  | |Procedure Name|
+|`inputParams`  | Array [`ADO_inputParams`]| |Input Params|
+|`data`  | dynamic | |data|
+|`expiresAt`  | DateTime |  |expiresAt|
+|`validFor`  | TimeSpan| new TimeSpan(0) | Valid For Time Period |
+|`repository`  | String  | null| Repository|
 
-**Return:** `void`
+**Return:** `Bool`
 
 </details>
