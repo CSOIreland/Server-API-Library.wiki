@@ -12,7 +12,6 @@ GetMD5 - Details
 
 Generate the MD5 hash of the input parameter. Returns `String`
 
-
 **Method:** `API.Utility.GetMD5`
 
 **Parameters:** 
@@ -22,6 +21,12 @@ Generate the MD5 hash of the input parameter. Returns `String`
 |`input`  | String  |  | Input String  |
 
 **Return:** `String`
+
+**Code usage C# example:** 
+
+```C#
+var signature = Utility.GetMD5(Utility.GetCustomConfig("APP_SALSA") + DTO.MtrInput);
+```
 
 </details>
 
@@ -102,8 +107,7 @@ Deserialize from JSON ignoring looping references. Returns `dynamic`
 GetCustomConfig - Details  
 </summary>  
 
-Get the value from a custom config by sectionName and key. Returns `String`
-
+Get the value from a custom config by `sectionName` and `key` (or `key`only). Returns `String`
 
 **Method:** `API.Utility.GetCustomConfig`
 
@@ -115,6 +119,12 @@ Get the value from a custom config by sectionName and key. Returns `String`
 |`key`  | String  |  | Configuration key|
 
 **Return:** `String`
+
+**Code usage C# example:** 
+
+```C#
+this.MtrInput = Utility.DecodeBase64ToUTF8((string)parameters["MtrInput"]);
+```
 
 </details>
 
@@ -138,5 +148,11 @@ Decode a base64 data into an UTF8 string. Returns `String`
 |`data`  | String  |  | Data String  |
 
 **Return:** `String`
+
+**Code usage C# example:** 
+
+```C#
+this.MtrInput = Utility.DecodeBase64ToUTF8((string)parameters["MtrInput"]);
+```
 
 </details>
