@@ -11,7 +11,7 @@ API Library MemCacheD
 #### Configuration
 <details>
 <summary>
-Configuration- Details  
+Configuration - Details  
 </summary>  
 
 Configuration of MemCacheD variables at `App.config`.
@@ -198,6 +198,8 @@ Get_ADO - Details
 
 </details>
 
+<hr>
+
 ## Get_BSO
 <details>
 <summary>
@@ -252,7 +254,7 @@ MemCachedD_Value cache = MemCacheD.Get_BSO<dynamic>("PxStat.Data", "Cube_API", "
 Remove_ADO - Details  
 </summary>  
 
-`Remove_ADO` get in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). Returns `MemCachedD_Value`.
+`Remove_ADO` remove in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). Returns `Bool`.
 
 **Method:** `API.MemCacheD.Remove_ADO`
 
@@ -272,16 +274,39 @@ Remove_ADO - Details
 |`value`  | `dynamic` |  | value|
 |`typeName`  | `string` |  | typeName|
 
-**Return:** `MemCachedD_Value` Object.
+**Return:** `Bool`.
 
-**`MemCachedD_Value`:** 
+</details>
+
+<hr>
+
+## Remove_BSO
+<details>
+<summary>
+Remove_BSO - Details  
+</summary>  
+
+`Remove_BSO` remove in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of service calls (BSO). Returns `Bool`.
+
+**Method:** `API.MemCacheD.Remove_BSO`
+
+**Parameters:** 
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`datetime`  | DateTime | new DateTime.Now | Date Time Now |
-|`expiresAt`  | DateTime | new DateTime(0) |Expires At Date Time |
-|`validFor`  | TimeSpan| new TimeSpan(0) | Valid For Time Period |
-|`hasData`  | Bool| false|Has Data Indicator|
-|`data`  | dynamic| null| Data|
+|`nameSpace`  | String  | |Name Space  |
+|`className`  | String  | |Class Name|
+|`methodName`  | String  | |Nethod Name|
+|`inputDTO`  | T| |input DTO Object|
+
+**Return:** `Bool`.
+
+**Code usage C# example:** 
+
+```C#
+MemCacheD.Remove_BSO<dynamic>("PxStat.Security", "Account_API", "ReadCurrentAccesss", DTO.CcnUsername);
+```
 
 </details>
+
+<hr>
