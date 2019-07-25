@@ -4,13 +4,13 @@
 
 * Details about the Apache Log4Net framework at [Log4Net](https://logging.apache.org/log4net/)
 
-#### Configuration
+#### Configuration Log4Net
 <details>
 <summary>
-Configuration- Details  
+Configuration Log4Net - Details  
 </summary>  
 
-Configuration of Log variables at `App.config`.
+> ### 1. Configuration of Log variables at `App.config`: `Log4Net `.
 
 ```java script
 <configuration>
@@ -18,16 +18,25 @@ Configuration of Log variables at `App.config`.
 		<section name="log4net" type="log4net.Config.Log4NetConfigurationSectionHandler, log4net" />
 	</configSections>
 	
-<log4net>
+        <log4net>
 		<root>
 			<!-- Set the level to ERROR for Live/UAT and ALL for TD-->
 			<level value="ALL"/>
-
 			<appender-ref ref="FileAppender"/>
 			<appender-ref ref="SmtpAppender"/>
 			<appender-ref ref="AdoNetAppender"/>
 		</root>
+	...
+	</log4net>
+</configuration>
+```
 
+> ### 2. Configuration of Log variables at `App.config`: `Log4Net` - `appender `- `FileAppender`.
+
+```java script
+<configuration>
+        <log4net>
+		...
 		<appender name="FileAppender" type="log4net.Appender.FileAppender">
 			<!-- Set threshold to ERROR for Live/UAT and ALL for TD-->
 			<threshold value="ALL"/>
@@ -38,6 +47,17 @@ Configuration of Log variables at `App.config`.
 			</layout>
 			<lockingModel type="log4net.Appender.FileAppender+InterProcessLock" />
 		</appender>
+
+		</log4net>
+</configuration>
+```
+
+> ### 3. Configuration of Log variables at `App.config`: `Log4Net` - `appender `- `SmtpAppender`.
+
+```java script
+<configuration>
+        <log4net>
+		...
 
 		<appender name="SmtpAppender" type="log4net.Appender.SmtpAppender">
 			<!-- Set threshold to ERROR for Live/UAT and OFF for TD-->
@@ -59,6 +79,17 @@ Configuration of Log variables at `App.config`.
 				<conversionPattern value="%date [%thread] %level %class.%method:%line - %message%newline"/>
 			</layout>
 		</appender>
+
+        </log4net>
+</configuration>
+```
+
+> ### 4. Configuration of Log variables at `App.config`: `Log4Net` - `appender `- `AdoNetAppender`.
+
+```java script
+<configuration>
+        <log4net>
+		...
 
 		<appender name="AdoNetAppender" type="log4net.Appender.AdoNetAppender">
 			<!-- Set threshold to ERROR for Live/UAT and ALL for TD-->
@@ -127,7 +158,7 @@ Configuration of Log variables at `App.config`.
 				<layout type="log4net.Layout.ExceptionLayout" />
 			</parameter>
 		</appender>
-	</log4net>
+        </log4net>
 </configuration>
 ```
 
@@ -135,34 +166,40 @@ Configuration of Log variables at `App.config`.
 
 <hr>
 
+#### Levels of Logging
+
+| Logging code | Logging Level | Scope|  
+| :--- | :--- | :--- | 
+|`Log.Instance.Info`  | Info | API Library|
+|`Log.Instance.Fatal`  | Fatal | API Library|
+|`Log.Instance.Debug`  | Debug | API Application|
+|`Log.Instance.Error`  | Error | API Application|
+
+#### Threshold of Logging
+
+| | Debug | TD| UAT| LIVE|
+| :--- | :--- |:--- | :--- | :--- | 
+|`File` (FileAppender) | ALL| ALL| ERROR| ERROR|
+|`SMTP` (SmtpAppender) | OFF| OFF| ERROR| ERROR|
+|`ADO` (AdoNetAppender) | ALL| ALL| ERROR| ERROR|
+      
+<hr>
+
 #### API Library Log - Usage examples
-<details>
-<summary>
-API Library Log - usage - Details  
-</summary>  
 
 ```java script
    Log.Instance.Info("SQL Server Connection Name: " + connectionName);
    Log.Instance.Debug("No data found");
+   Log.Instance.Fatal("Fatal error found"); 
+   Log.Instance.Error("Error found"); 
 ```
-</details>
+
 
 <hr>
 
-#### API Library Log - Levels of Logging
+#### API Library Log - `appender` Logging to Database ![ConfigurationOK](https://user-images.githubusercontent.com/5030226/61864740-dc592500-aec9-11e9-8646-d7857ae6068e.png)
 
-| Logging code | application | Logging Level| Environment |
-| :--- | :--- | :--- | :--- | 
-|`Log.Instance.Info`  | API Library | Info | Outside Production |
-|`Log.Instance.Fatal`  | API Library | Fatal | Production   |
-|`Log.Instance.Debug`  | API Library | Debug | Development - Outside Production |
-|`Log.Instance.Error`  | API Library | Error | Development - Outside Production |
-    
-<hr>
-
-#### API Library Log - `appender` Logging to Database ![OptionalOK](https://user-images.githubusercontent.com/5030226/61723455-16a8b200-ad64-11e9-8f49-064667843fe7.png)
-
-API Library Log Logging event can be written to Database as optional see Configuration of Log variables at `App.config` section `<appender name="AdoNetAppender" type="log4net.Appender.AdoNetAppender">`. 
+API Library Log Logging event can be written to Database as see Configuration of Log variables at `App.config` section `<appender name="AdoNetAppender" type="log4net.Appender.AdoNetAppender">`. 
 To use this `appender` configuration is required to run script on database to create `TD_LOGGING` table as listed below:
 
 ```SQL
