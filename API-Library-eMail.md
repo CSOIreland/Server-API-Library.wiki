@@ -5,7 +5,7 @@
 #### Configuration
 <details>
 <summary>
-Configuration- Details  
+Configuration - Details  
 </summary>  
 
 Configuration of Email variables at `App.config`.
