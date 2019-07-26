@@ -5,7 +5,7 @@
 #### Configuration
 <details>
 <summary>
-Configuration- Details  
+Configuration - Details  
 </summary>  
 
 Configuration of Active Directory variables at `App.config`.
@@ -41,7 +41,7 @@ Configuration of Active Directory variables at `App.config`.
 ## Search
 <details>
 <summary>
-Search- Details  
+Search - Details  
 </summary>  
 Search for User at Active Directory in the configured Domain. Returns the Active Directory User.
 
@@ -62,7 +62,7 @@ Search for User at Active Directory in the configured Domain. Returns the Active
 ## IsAuthenticated
 <details>
 <summary>
-IsAuthenticated- Details  
+IsAuthenticated - Details  
 </summary>  
 Checks if the user is authenticated against Active Directory.
 
