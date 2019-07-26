@@ -8,7 +8,7 @@ API.Library reference files:
 * API.Library.dll.config
 * API.Library.pdb
 
-More details about The PxStat Server Code Configuration at [Server Code Configuration].(https://github.com/CSOIreland/PxStat/wiki/Server-Code-Configuration)
+More details about The PxStat Server Code Configuration at [Server Code Configuration](https://github.com/CSOIreland/PxStat/wiki/Server-Code-Configuration)
 
 Here you can find the following information about the **Server API Library**:
 
