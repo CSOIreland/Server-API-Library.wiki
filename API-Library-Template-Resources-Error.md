@@ -1,4 +1,4 @@
-[Home](Home) / [API Library Template](API-Library-Template) / [eMail](API-Library-Template-Resources-Error)
+[Home](Home) / [API Library Template](API-Library-Template) / [Error](API-Library-Template-Resources-Error)
 
 ### **Error.cs** sample class Template.
 
