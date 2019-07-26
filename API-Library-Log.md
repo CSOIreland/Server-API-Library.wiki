@@ -224,10 +224,6 @@ GO
 <hr>
 
 ## Instance
-<details>
-<summary>
-Instance - Details  
-</summary>  
 
 Send an Log by using the default template. Returns `void`
 
@@ -241,5 +237,3 @@ Send an Log by using the default template. Returns `void`
 |`template`  | String  | Properties.Resources.Log |default template  |
 
 **Return:** `ILog`
-
-</details>
