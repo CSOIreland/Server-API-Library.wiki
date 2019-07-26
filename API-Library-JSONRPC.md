@@ -10,7 +10,7 @@ The  API Library JSONRPC Methods list with Parameters, Return examples.
 #### Configuration
 <details>
 <summary>
-Configuration- Details  
+Configuration - Details  
 </summary>  
 
 Configuration of JSONRPC variables at `App.config`.
