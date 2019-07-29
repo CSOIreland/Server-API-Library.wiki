@@ -79,7 +79,7 @@ Open Connection to Data Base.
 `API.ADO.OpenConnection` code example: 
 
 ```c#
- public void OpenConnection(string connectionName)
+public void OpenConnection(string connectionName)
         {
             try
             {
