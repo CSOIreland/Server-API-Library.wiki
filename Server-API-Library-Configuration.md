@@ -1,7 +1,7 @@
 [Home](Home) / [Configuration](Server-API-Library-Configuration)  
 
 #### The PxStat Application Server API Library - Configuration
-The **Server API Library** Solution need contain libraries reference listed as below:
+The **Server API Library** Solution need contain libraries references listed as below:
 
 `\src\API.Library\packages.config`
 
