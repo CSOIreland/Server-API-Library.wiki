@@ -22,6 +22,8 @@
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template)
 
+  * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Test-Configuration)
+
   * Entities
 
      * [ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-ADO)
