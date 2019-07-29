@@ -1,4 +1,4 @@
-[Home](Home) / [API Library Template](API-Library-Template) / [eMail](API-Library-Template-Resources-Email)
+[Home](Home) / [API Library Test](API-Library-Test) / [eMail](API-Library-Test-Resources-Email)
 
 ### **eMail.html** sample email HTML Template.
 
