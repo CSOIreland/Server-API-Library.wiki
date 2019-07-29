@@ -1,4 +1,4 @@
-[Home](Home) / [API Library Test](API-Library-Test) / [JSONRPC](API-Library-Test-JSONRPC)
+[Home](Home) / [API Test](API-Test) / [JSONRPC](API-Library-Test-JSONRPC)
 
 ### **JSONRPC.cs** sample Class Template.
 
