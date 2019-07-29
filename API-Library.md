@@ -4,6 +4,7 @@
 Here you can find the following information about the **Server API Library**:
 
 * [Home (this page)](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library)
+* [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
 * [eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail)
 * [Active Directory](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Active-Directory)
 * [ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-ADO)
