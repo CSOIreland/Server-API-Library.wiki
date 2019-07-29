@@ -1,4 +1,4 @@
-[Home](Home) / [API Test](API-Library)
+[Home](Home) / [API Library](API-Library)
 
 ### The PxStat Application _Server API Library_ available method list with Parameters, Return examples. 
 Here you can find the following information about the **Server API Library**:
