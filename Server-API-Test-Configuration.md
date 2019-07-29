@@ -3,7 +3,8 @@
 #### The PxStat Application Server API Test - Configuration
 The **Server API Test** Solution need contain libraries references listed as below:
 
-`\src\API.Library\packages.config`
+`\src\API.Test\packages.config`
+
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
