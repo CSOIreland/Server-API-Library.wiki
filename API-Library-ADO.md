@@ -76,7 +76,7 @@ Open Connection to Data Base.
 
 **Return:** `void`.
 
-**API.ADO.OpenConnection example: 
+`API.ADO.OpenConnection` code example: 
 
 ```c#
  public void OpenConnection(string connectionName)
