@@ -53,6 +53,16 @@ Open Connection to Data Base (`defaultConnection`).
 
 **Return:** Access to SQL Server.
 
+`API.ADO.ADO` code example: 
+
+```c#
+public ADO() : this(API_ADO_DEFAULT_CONNECTION)
+        {
+        }
+```
+```c#
+internal static string API_ADO_DEFAULT_CONNECTION = ConfigurationManager.AppSettings["API_ADO_DEFAULT_CONNECTION"];
+```
 </details>
 
 <hr>
