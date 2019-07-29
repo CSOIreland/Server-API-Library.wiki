@@ -1,12 +1,13 @@
   * [Installation](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
 
-  * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
 
 <details>
 
  <summary>Server API Library</summary>
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library)
+
+  * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
 
   * [eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail)
   * [Active Directory](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Active-Directory)
