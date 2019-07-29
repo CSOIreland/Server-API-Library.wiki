@@ -5,7 +5,7 @@
 
  <summary>Server API Library</summary>
 
-  * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library)
+  * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test)
 
   * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
 
