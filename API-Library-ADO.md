@@ -40,7 +40,7 @@ ADO - Details
 </summary>  
 
 API Library ADO handle SQL Server
-Open Connection to Data Base.
+Open Connection to Data Base (`defaultConnection`).
 
 
 **Method:** `API.ADO.ADO`
