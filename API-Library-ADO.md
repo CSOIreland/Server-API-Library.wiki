@@ -76,6 +76,23 @@ Open Connection to Data Base.
 
 **Return:** `void`.
 
+**API.ADO.OpenConnection example: 
+
+```c#
+ public void OpenConnection(string connectionName)
+        {
+            try
+            {
+            ...
+            // Get the Connection String form the associated Name
+            string connectionString = ConfigurationManager.ConnectionStrings[connectionName].ConnectionString;
+            connection = new SqlConnection(connectionString);
+            connection.Open();
+            ...
+            }
+        }
+```
+
 </details>
 
 <hr>
