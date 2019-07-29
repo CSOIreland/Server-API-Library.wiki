@@ -1,4 +1,4 @@
-[Home](Home) / [Configuration](Server-API-Test-Configuration)  
+[Home](Home) / [Configuration](API-Library-Test-Configuration)  
 
 #### The PxStat Application Server API Test - Configuration
 The **Server API Test** Solution need contain libraries references listed as below:
