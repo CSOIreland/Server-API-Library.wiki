@@ -18,7 +18,7 @@
 </details>
 
 <details>
- <summary>Server API Library - Test</summary>
+ <summary>Server API Test</summary>
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template)
 
