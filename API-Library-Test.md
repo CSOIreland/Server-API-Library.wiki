@@ -7,16 +7,16 @@ Here you can find the following information about the **Server API Test**:
 
 * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Test-Configuration)
 
- * Entities
+* Entities
 
-     * [ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-ADO)
-     * [Email](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-Email)
-     * [JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-JSONRPC)
-     * [MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-MemCacheD)
-     * [ReCAPTCHA](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-ReCAPTCHA)
+     * [ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Test-ADO)
+     * [Email](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Test-Email)
+     * [JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Test-JSONRPC)
+     * [MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Test-MemCacheD)
+     * [ReCAPTCHA](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Test-ReCAPTCHA)
 
   * Resources
 
-     * [eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-Resources-eMail)
-     * [Error](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Template-Resources-Error)
+     * [eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Test-Resources-eMail)
+     * [Error](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Test-Resources-Error)
 
