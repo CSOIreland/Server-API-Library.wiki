@@ -1,13 +1,21 @@
   * [Installation](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
 
+<details>
+
+<summary>Configuration</summary>  
+
+  * [Home](https://github.com/PC-Axis/PxStat/wiki/Configuration)
+
+  * [API Library](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)  
+  * [API Test](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Configuration)
+
+</details>
 
 <details>
 
  <summary>Server API Library</summary>
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library)
-
-  * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
 
   * [eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail)
   * [Active Directory](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Active-Directory)
@@ -24,8 +32,6 @@
  <summary>Server API Test</summary>
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test)
-
-  * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Configuration)
 
   * Entities
 
