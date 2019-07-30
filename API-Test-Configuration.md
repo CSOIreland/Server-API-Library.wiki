@@ -1,4 +1,4 @@
-[Home](Home) / [API Test](API-Test) / [Configuration](API-Test-Configuration)  
+[Home](Home) / [Configuration](Configuration) / [Configuration](API-Test-Configuration)  
 
 ### 1. Content of test\API.Test\packages.config file.
 
