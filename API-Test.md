@@ -13,7 +13,7 @@ Here you can find the following information about the **Server API Test**:
      * [MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-MemCacheD)
      * [ReCAPTCHA](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-ReCAPTCHA)
 
-  * Resources
+* Resources
 
      * [eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Resources-eMail)
      * [Error](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Resources-Error)
