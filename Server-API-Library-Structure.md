@@ -7,7 +7,7 @@ The **API Library** has the following folder structure:
   * `/eMail`
 
 ## `/Entities`
-This folder contains the Bootstrap version used to compile the **SCSS** file `app.bootstrap.guideline.scss` into the homonymous **CSS** stylesheet `app.bootstrap.guideline.css` that can be imported into any derived application.
+This folder contains the Entities (Classes), compiled to API Library that can be use as reference at the PxStat application.
 
 ## `/eMail`
-This folder contains the JS and CSS source-code of the library.  
+This folder contains the eMail class use for sending email, compiled to API Library.  
