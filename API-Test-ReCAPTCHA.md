@@ -1,4 +1,4 @@
-[Home](Home) / [API Test](API-Test) / [ReCAPTCHA](API-Library-Test-ReCAPTCHA)
+[Home](Home) / [API Test](API-Test) / [ReCAPTCHA](API-Test-ReCAPTCHA)
 
 ### **ReCAPTCHA** sample Class Template.
 
