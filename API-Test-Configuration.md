@@ -31,7 +31,7 @@ The **Server API Test** Solution need contain libraries references listed as bel
 * `test\API.Test\Web.Test.config` - Test environment  (Test)
 * `test\API.Test\Web.UATconfig` - UAT environment  (UAT)
 
-#### `\PxStat\Web.config` entries listed as below:
+#### `test\API.Test\Web.config` entries listed as below:
 
   * #### IIS - Compilation & Worker limit
 
