@@ -1,6 +1,6 @@
-[Home](Home) / [Structure](Structure) / 
+[Home](Home) / [Structure](Structure) / [API Library](Server-API-Library-Structure)
 
-The **Client API Library** has the following folder structure:
+The **API Library** has the following folder structure:
 
 ## `root/`
 * `/bootstrap`
