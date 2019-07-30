@@ -1,5 +1,6 @@
 * [Installation](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
 ***
+
 <details>  
 
 <summary>Configuration</summary>  
