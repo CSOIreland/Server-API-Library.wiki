@@ -19,102 +19,9 @@
 </packages>
 ```
 
-### 2. Solution web.config - Configuration
+### 2. Solution App.config - Configuration
 
-**Each Deployment environment have specific `test\API.Test\Web.config` file:**
-* `test\API.Test\Web.config` - Development environment  (Debug)
-* `test\API.Test\Web.Live.config` - Production environment  (Live)
-* `test\API.Test\Web.Test.config` - Test environment  (Test)
-* `test\API.Test\Web.UATconfig` - UAT environment  (UAT)
-
-#### `test\API.Test\Web.config` entries listed as below:
-
-  * #### IIS - Compilation & Worker limit
-
-```xml
-<configuration>
-  <system.web>
-    <compilation debug="true" targetFramework="4.7.2" />
-    <!-- executionTimeout (Seconds), maxRequestLength (KB) = APP_PX_MAX_SIZE_BYTE + 1MB  -->
-    <httpRuntime executionTimeout="3600" maxRequestLength="11264" targetFramework="4.7.2" />
-  </system.web>
-  ...
-</configuration>
-```
-
-  * #### IIS - Request limit and handlers
-
-```xml
-<configuration>
-  ...
-  <system.webServer>
-
-  <security>
-      <requestFiltering>
-        <!-- maxAllowedContentLength (B) APP_PX_MAX_SIZE_BYTE + 1MB -->
-        <requestLimits maxAllowedContentLength="11534336" />
-      </requestFiltering>
-    </security>
-
-    <handlers>
-      <!-- Add the handler to instruct IIS to serve the JSON RPC webservice requests -->
-      <add verb="POST,GET" path="api.jsonrpc" name="API" type="API.JSONRPC" />
-    </handlers>
-  ...
-  </system.webServer>
-  ...
-</configuration>
-```
-
-  * #### CORS - Cross-Origin Resource Sharing
-
-```xml
-<configuration>
-  ...
-  <system.webServer>
-  <httpProtocol>
-      <customHeaders>
-        <!-- Local CORS -->
-        <add name="Access-Control-Allow-Origin" value="http://localhost" />
-        <add name="Access-Control-Allow-Headers" value="Origin, X-Requested-With, Content-Type, Accept" />
-        <add name="Access-Control-Allow-Credentials" value="true" />
-      </customHeaders>
-    </httpProtocol>
-
-    <rewrite>
-      <outboundRules>
-        <!-- Private CORS - Default -->
-        <rule name="Access-Control-Allow-Origin" enabled="true" patternSyntax="Wildcard">
-          <match serverVariable="RESPONSE_Access-Control-Allow-Origin" pattern="*" />
-          <conditions trackAllCaptures="false"></conditions>
-          <action type="Rewrite" value="{HTTP_ORIGIN}" />
-        </rule>
-        <!-- Private CORS - DNS filter -->
-        <!--
-				<rule name="WWW-Authenticate" enabled="true" patternSyntax="Wildcard">
-					<match serverVariable="RESPONSE_WWW-Authenticate" pattern="*" />
-					<conditions>
-						<add input="{HTTP_ORIGIN}" pattern="https://domain" negate="true" />
-					</conditions>
-					<action type="Rewrite" value="Anonymous" />
-				</rule>
-				-->
-        <!-- Private CORS - IP filter -->
-        <!--
-				<rule name="WWW-Authenticate" enabled="true" patternSyntax="Wildcard">
-					<match serverVariable="RESPONSE_WWW-Authenticate" pattern="*" />
-					<conditions>
-						<add input="{REMOTE_ADDR}" pattern="x.y.z.j" negate="true" />
-					</conditions>
-					<action type="Rewrite" value="Anonymous" />
-				</rule>
-				-->
-      </outboundRules>
-    </rewrite>
-  </system.webServer>
-  ...
-</configuration>
-```
+#### `src\API.Library\App.config` entries listed as below:
 
   * #### API - JSONRPC
   More details about API Library JSONRPC at [API Library JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-JSONRPC)
@@ -126,7 +33,7 @@
     <!-- JSONRPC - Success response (case sensitive) -->
     <add key="API_JSONRPC_SUCCESS" value="success" />
     <!-- JSONRPC - Windows Authentication [ANONYMOUS, WINDOWS, ANY] -->
-    <add key="API_JSONRPC_AUTHENTICATION_TYPE" value="ANY" />
+    <add key="API_JSONRPC_AUTHENTICATION_TYPE" value="WINDOWS" />
 
    </appSettings>
   ...
@@ -142,7 +49,7 @@ More details about API Library Active Directory at [API Library Active Directory
    ...
    <appSettings>
      <!-- Active Directory - Domain -->
-    <add key="API_AD_DOMAIN" value="CSOCORK" />
+    <add key="API_AD_DOMAIN" value="" />
     <!-- Active Directory - Path -->
     <add key="API_AD_PATH" value="" />
     <!-- Active Directory - Username -->
@@ -190,28 +97,29 @@ More details about API Library eMail at [API Library eMail](https://github.com/C
 <configuration>
    ...
    <appSettings>
-    <!-- EMAIL - MAIL - Sender (it covers From and ReplyTo as well) -->
-    <add key="API_EMAIL_MAIL_SENDER" value="" />
-    <!-- EMAIL - SMTP - Server IP address -->
-    <add key="API_EMAIL_SMTP_SERVER" value="" />
-    <!-- EMAIL - SMTP - Port number -->
-    <add key="API_EMAIL_SMTP_PORT" value="" />
-    <!-- EMAIL - SMTP - Switch on [TRUE] or off [FALSE] the authentication -->
-    <add key="API_EMAIL_SMTP_AUTHENTICATION" value="FALSE" />
-    <!-- EMAIL - SMTP - Set the Username if authentication is required -->
-    <add key="API_EMAIL_SMTP_USERNAME" value="" />
-    <!-- EMAIL - SMTP - Set the Password if authentication is required -->
-    <add key="API_EMAIL_SMTP_PASSWORD" value="" />
-    <!-- EMAIL - SMTP - Switch on [TRUE] or off [FALSE] the SSL -->
-    <add key="API_EMAIL_SMTP_SSL" value="FALSE" />
-    <!-- EMAIL - TEMPLATE - Title -->
-    <add key="API_EMAIL_TEMPLATE_TITLE" value="PxStat" />
-    <!-- EMAIL - TEMPLATE - Sub Title -->
-    <add key="API_EMAIL_TEMPLATE_SUBTITLE" value="localhost/data.cso.ie" />
-    <!-- EMAIL - TEMPLATE - Website Name -->
-    <add key="API_EMAIL_TEMPLATE_WEBSITE_NAME" value="CSO.ie" />
-    <!-- EMAIL - TEMPLATE - Website URL -->
-    <add key="API_EMAIL_TEMPLATE_WEBSITE_URL" value="https://www.cso.ie" />
+     <!-- EMAIL - MAIL - Sender (it covers From and ReplyTo as well) -->
+     <add key="API_EMAIL_MAIL_SENDER" value="" />
+     <!-- EMAIL - SMTP - Server IP address -->
+     <add key="API_EMAIL_SMTP_SERVER" value="" />
+     <!-- EMAIL - SMTP - Port number -->
+     <add key="API_EMAIL_SMTP_PORT" value="" />
+     <!-- EMAIL - SMTP - Switch on [TRUE] or off [FALSE] the authentication -->
+     <add key="API_EMAIL_SMTP_AUTHENTICATION" value="FALSE" />
+     <!-- EMAIL - SMTP - Set the Username if authentication is required -->
+     <add key="API_EMAIL_SMTP_USERNAME" value="" />
+     <!-- EMAIL - SMTP - Set the Password if authentication is required -->
+     <add key="API_EMAIL_SMTP_PASSWORD" value="" />
+     <!-- EMAIL - SMTP - Switch on [TRUE] or off [FALSE] the SSL -->
+     <add key="API_EMAIL_SMTP_SSL" value="FALSE" />
+
+     <!-- EMAIL - TEMPLATE - Title -->
+     <add key="API_EMAIL_TEMPLATE_TITLE" value="" />
+     <!-- EMAIL - TEMPLATE - Sub Title -->
+     <add key="API_EMAIL_TEMPLATE_SUBTITLE" value="" />
+     <!-- EMAIL - TEMPLATE - Website Name -->
+     <add key="API_EMAIL_TEMPLATE_WEBSITE_NAME" value="" />
+     <!-- EMAIL - TEMPLATE - Website URL -->
+     <add key="API_EMAIL_TEMPLATE_WEBSITE_URL" value="" />
 
    </appSettings>
   ...
@@ -248,13 +156,12 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 <configuration>
    ...
    <appSettings>
-    <!-- MemCacheD - Switch on [TRUE] or off [FALSE] the MemCacheD -->
-    <add key="API_MEMCACHED_ENABLED" value="TRUE" />
-    <!-- MemCacheD - Maximum validity in number of seconds that MemCacheD can handle (30 days = 2592000) -->
-    <add key="API_MEMCACHED_MAX_VALIDITY" value="2592000" />
-    <!-- MemCacheD - Salsa code to isolate the cache records form other applications or environments -->
-    <add key="API_MEMCACHED_SALSA" value="test-incubator.cso.ie/ws.cso.ie/td10" />
-
+        <!-- MemCacheD - Switch on [TRUE] or off [FALSE] the MemCacheD -->
+	<add key="API_MEMCACHED_ENABLED" value="FALSE" />
+	<!-- MemCacheD - Maximum validity in number of seconds that MemCacheD can handle (30 days = 2592000) -->
+	<add key="API_MEMCACHED_MAX_VALIDITY" value="2592000" />
+	<!-- MemCacheD - Salsa code to isolate the cache records form other applications or environments -->
+	<add key="API_MEMCACHED_SALSA" value="subdomain.domain.extension" />
 
    </appSettings>
   ...
