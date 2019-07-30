@@ -4,7 +4,7 @@
 
 <summary>Configuration</summary>  
 
-  * [Home](https://github.com/PC-Axis/PxStat/wiki/Configuration)
+  * [Home](Configuration)
 
   * [API Library](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)  
   * [API Test](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Configuration)
