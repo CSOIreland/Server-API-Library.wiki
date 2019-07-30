@@ -1,4 +1,4 @@
-[Home](Home) / [API Test](API-Test) / [eMail](API-Library-Test-Email)
+[Home](Home) / [API Test](API-Test) / [eMail](API-Test-Email)
 
 ### **eMail.cs** sample Class Template.
 
