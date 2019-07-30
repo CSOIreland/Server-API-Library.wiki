@@ -5,8 +5,6 @@ Here you can find the following information about the **Server API Test**:
 
 * [Home (this page)](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test)
 
-* [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Configuration)
-
 * Entities
 
      * [ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-ADO)
