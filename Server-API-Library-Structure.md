@@ -6,8 +6,14 @@ The **API Library** has the following folder structure:
 * `/Entities`
   * `/eMail`
 
+
+***
+
+
 ## `/Entities`
 This folder contains the Entities (Classes), compiled to API Library that can be use as reference at the PxStat application.
+
+***
 
 ## `/eMail`
 This folder contains the eMail class use for sending email, compiled to API Library.  
