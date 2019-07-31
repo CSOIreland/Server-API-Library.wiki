@@ -7,6 +7,10 @@ The **API Test** has the following folder structure:
   * `/Samples`
 * `/Resources`
 
+More details about the **Server API Test** at [Server API Test](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test).
+
+***
+
 ## `/Entities/Samples`
 This folder contains the Entities (Classes) templates, that can be used to either test the present library or as a canvas to start a new project.
 
