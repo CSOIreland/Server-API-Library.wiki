@@ -153,14 +153,6 @@ More details about API Library Active Directory at [API Library Active Directory
     <add key="API_AD_USERNAME" value="" />
     <!-- Active Directory - Password -->
     <add key="API_AD_PASSWORD" value="" />
-    <!-- Active Directory - Attribute for Username -->
-    <add key="API_AD_ATTRIBUTE_USERNAME" value="cn" />
-    <!-- Active Directory - Attribute for Email -->
-    <add key="API_AD_ATTRIBUTE_EMAIL" value="mail" />
-    <!-- Active Directory - Attribute for First Name -->
-    <add key="API_AD_ATTRIBUTE_FIRSTNAME" value="givenName" />
-    <!-- Active Directory - Attribute for Last Name -->
-    <add key="API_AD_ATTRIBUTE_LASTNAME" value="sn" />
    </appSettings>
   ...
 </configuration>
