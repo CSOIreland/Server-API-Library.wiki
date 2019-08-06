@@ -77,8 +77,8 @@ CREATE TABLE [dbo].[TD_LOGGING](
 	[LGG_CLASS] [varchar](256) NULL,
 	[LGG_METHOD] [varchar](256) NULL,
 	[LGG_LINE] [varchar](8) NULL,
-	[LGG_MESSAGE] [varchar](max) NULL,
-	[LGG_EXCEPTION] [varchar](max) NULL,
+	[LGG_MESSAGE] [nvarchar](max) NULL,
+	[LGG_EXCEPTION] [nvarchar](max) NULL,
  CONSTRAINT [PK_TD_LOGGING] PRIMARY KEY CLUSTERED 
 (
 	[LGG_ID] ASC
