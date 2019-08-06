@@ -213,4 +213,4 @@ Remove all the cached records stored into a Cas Repository.
 
 **Parameters:** `N/A`
 
-**Return:** `void`.
+**Return:** `void`
