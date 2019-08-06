@@ -1,6 +1,8 @@
 [Home](Home) / [API Library](API-Library) / [ReCAPTCHA](API-Library-ReCAPTCHA)
 
-### API Library ReCAPTCHA handle the Google ReCaptcha to validate human inputs in forms. The  API Library ReCAPTCHA Methods list with Parameters, Return examples.
+### API Library ReCAPTCHA handle the Google ReCaptcha to validate human inputs in forms. The  API Library ReCAPTCHA Methods list with Parameters.
+
+More details about ReCAPTCHA v2 at [ReCAPTCHA](https://developers.google.com/recaptcha/intro)
 
 #### Configuration
 <details>
@@ -11,8 +13,6 @@ Configuration- Details
 Configuration of ReCAPTCHA variables at `App.config`.
 
 More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
-
-More details about ReCAPTCHA v2 at [ReCAPTCHA](https://developers.google.com/recaptcha/intro)
 
 </details>
 
