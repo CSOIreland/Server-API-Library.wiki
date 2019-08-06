@@ -20,10 +20,6 @@ More details about **The Server API Library** Configuration at [Configuration](h
 <hr>
 
 ## Send
-<details>
-<summary>
-Send - Details  
-</summary>  
 
 Send an Email by using the default template. Returns `void`
 
@@ -37,5 +33,3 @@ Send an Email by using the default template. Returns `void`
 |`template`  | String  | Properties.Resources.eMail |default template  |
 
 **Return:** `void`
-
-</details>
