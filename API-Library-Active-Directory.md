@@ -16,6 +16,22 @@ More details about **The Server API Library** Configuration at [Configuration](h
 
 <hr>
 
+## List
+
+Search for User at Active Directory in the configured Domain. Returns the Active Directory User.
+
+**Method:** `API.ActiveDirectory.List`
+
+**Parameters:** 
+
+| Name | Type | Default | Description |
+| :--- | :--- | :--- | :--- | 
+|`username`  | String  | null |username |
+
+**Return:** `The Active Directory User` or `null`
+
+<hr>
+
 ## Search
 
 Search for User at Active Directory in the configured Domain. Returns the Active Directory User.
