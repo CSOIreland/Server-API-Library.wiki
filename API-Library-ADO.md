@@ -18,10 +18,6 @@ More details about **The Server API Library** Configuration at [Configuration](h
 <hr>
 
 ## ADO
-<details>
-<summary>
-ADO - Details  
-</summary>  
 
 API Library ADO handle SQL Server
 Open Connection to Data Base (`defaultConnection`).
@@ -47,7 +43,7 @@ public ADO() : this(API_ADO_DEFAULT_CONNECTION)
 ```c#
 internal static string API_ADO_DEFAULT_CONNECTION = ConfigurationManager.AppSettings["API_ADO_DEFAULT_CONNECTION"];
 ```
-</details>
+
 
 <hr>
 
