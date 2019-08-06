@@ -15,27 +15,14 @@ Configuration - Details
 
 Configuration of JSONRPC variables at `App.config`.
 
-```java script
-<configuration>
-	<AppSettings>
-		<!-- JSONRPC - Success response (case sensitive) -->
-		<add key="API_JSONRPC_SUCCESS" value="success" />
-		<!-- JSONRPC - Windows Authentication [ANONYMOUS, WINDOWS, ANY] -->
-		<add key="API_JSONRPC_AUTHENTICATION_TYPE" value="WINDOWS" />
-	</AppSettings>
-</configuration>
-```
+More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
 
 </details>
 
 
 <hr>
 
-## Process Request
-<details>
-<summary>
-Process Request- Details  
-</summary>  
+## ProcessRequest
 
 The Proces sRequest executed automatically by the iHttpHandler interface.
 
