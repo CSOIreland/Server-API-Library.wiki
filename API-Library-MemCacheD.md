@@ -86,12 +86,6 @@ More details about **The Server API Library** Configuration at [Configuration](h
 
 **Return:** `Bool`
 
-**Code usage C# example:** 
-
-```C#
-MemCacheD.Store_BSO<dynamic>("PxStat.Data", "Cube_API", "ReadCollection", theCubeDTO, theResponse.data, new DateTime(), Resources.Constants.C_CAS_DATA_CUBE_READ_COLLECTION);
-```
-
 <hr>
 
 ## CasRepositoryFlush
@@ -107,12 +101,6 @@ Remove all the cached records stored into a Cas Repository. Returns `void`
 |`repository`  | String  |  |repository  |
 
 **Return:** `void`
-
-**Code usage C# example:** 
-
-```C#
-MemCacheD.CasRepositoryFlush(Resources.Constants.C_CAS_DATA_COMPARE_READ_ADDITION + latestRelease.RlsCode);
-```
 
 <hr>
 
@@ -186,12 +174,6 @@ MemCacheD.CasRepositoryFlush(Resources.Constants.C_CAS_DATA_COMPARE_READ_ADDITIO
 |`hasData`  | Bool| false|Has Data Indicator|
 |`data`  | dynamic| null| Data|
 
-**Code usage C# example:** 
-
-```C#
-MemCachedD_Value cache = MemCacheD.Get_BSO<dynamic>("PxStat.Data", "Cube_API", "ReadDataset", DTO);
-```
-
 <hr>
 
 ## Remove_ADO
@@ -236,12 +218,6 @@ MemCachedD_Value cache = MemCacheD.Get_BSO<dynamic>("PxStat.Data", "Cube_API", "
 |`inputDTO`  | T| |input DTO Object|
 
 **Return:** `Bool`.
-
-**Code usage C# example:** 
-
-```C#
-MemCacheD.Remove_BSO<dynamic>("PxStat.Security", "Account_API", "ReadCurrentAccesss", DTO.CcnUsername);
-```
 
 <hr>
 
