@@ -12,7 +12,7 @@ Configuration - Details
 
 Configuration of Email variables at `App.config`.
 
-More details about **The Server API Library** Configuration at [Server Code Configuration](https://github.com/CSOIreland/PxStat/wiki/Server-Code-Configuration)
+More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
 
 </details>
 
