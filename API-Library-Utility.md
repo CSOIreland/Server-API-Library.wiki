@@ -136,7 +136,7 @@ this.MtrInput = Utility.DecodeBase64ToUTF8((string)parameters["MtrInput"]);
 DecodeBase64ToUTF8 - Details  
 </summary>  
 
-Decode a base64 data into an UTF8 string. Returns `String`
+Decode a `base64` data into a C# UTF8 string, which covers for both UTF8 and UTF16. Returns `String`
 
 
 **Method:** `API.Utility.DecodeBase64ToUTF8`
