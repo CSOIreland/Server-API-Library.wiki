@@ -45,7 +45,7 @@ More details about **The Server API Library** Configuration at [Configuration](h
 |`value`  | `dynamic` |  | value|
 |`typeName`  | `string` |  | typeName|
 
-**Return:** `Bool`
+**Return:** `Boolean` (true or false)
 
 <hr>
 
@@ -68,7 +68,7 @@ More details about **The Server API Library** Configuration at [Configuration](h
 |`validFor`  | TimeSpan| new TimeSpan(0) | Valid For Time Period |
 |`repository`  | String  | null| Repository|
 
-**Return:** `Bool`
+**Return:** `Boolean` (true or false)
 
 <hr>
 
@@ -182,7 +182,7 @@ Remove all the cached records stored into a Cas Repository.
 |`value`  | `dynamic` |  | value|
 |`typeName`  | `string` |  | typeName|
 
-**Return:** `Bool`
+**Return:** `Boolean` (true or false)
 
 <hr>
 
@@ -201,7 +201,7 @@ Remove all the cached records stored into a Cas Repository.
 |`methodName`  | String  | |Nethod Name|
 |`inputDTO`  | T| |input DTO Object|
 
-**Return:** `Bool`
+**Return:** `Boolean` (true or false)
 
 <hr>
 
