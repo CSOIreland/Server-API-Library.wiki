@@ -1,4 +1,4 @@
-[Home](Home) / [Configuration](Configuration) / [API Library](Server-API-Library-Configuration)  
+[Home](Home) / [Configuration](Configuration) 
 
 ### Solution App.config - Configuration
 
