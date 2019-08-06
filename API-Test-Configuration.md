@@ -1,6 +1,6 @@
 [Home](Home) / [Configuration](Configuration) / [API Test](API-Test-Configuration)  
 
-### 1. Solution web.config - Configuration
+### Solution web.config - Configuration
 
 **Each Deployment environment have specific `test\API.Test\Web.config` file:**
 * `test\API.Test\Web.config` - Development environment  (Debug)
