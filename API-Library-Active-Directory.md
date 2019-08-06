@@ -28,7 +28,7 @@ Search for User at Active Directory in the configured Domain. Returns the Active
 | :--- | :--- | :--- | :--- | 
 |`username`  | String  | null |username |
 
-**Return:** `The Active Directory User` or `null`
+**Return:**  `IDictionary<string, Object>`
 
 <hr>
 
@@ -44,7 +44,7 @@ Search for User at Active Directory in the configured Domain. Returns the Active
 | :--- | :--- | :--- | :--- | 
 |`username`  | String  |  |username |
 
-**Return:** `The Active Directory User` or `null`
+**Return:** `IDictionary<string, Object>`
 
 <hr>
 
