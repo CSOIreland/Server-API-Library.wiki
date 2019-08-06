@@ -16,9 +16,14 @@ This folder contains the Entities (Classes) templates, that can be used to eithe
 
 More details about the **Server API Test** at [Server API Test](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test).
 
+e.g. ADO, Email, JSONRPC, MemCacheD, ReCAPTCHA etc...
+
+
 ***
 
 ## `/Resources`
 This folder contains the eMail and Error templates.  
+
+ e.g. eMail, Error etc...
 
 More details about the **Server API Test** at [Server API Test](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test).
