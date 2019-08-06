@@ -10,23 +10,7 @@ Configuration - Details
 
 Configuration of ADO variables at `App.config`.
 
-```java script
-<configuration>
-	<AppSettings>
-		<!-- ADO - Default Connection Name -->
-		<add key="API_ADO_DEFAULT_CONNECTION" value="defaultConnection" />
-		<!-- ADO - Execution timeout in seconds -->
-		<add key="API_ADO_EXECUTION_TIMEOUT" value="600" />
-		<!-- ADO - Bulk Copy timeout in seconds -->
-		<add key="API_ADO_BULKCOPY_TIMEOUT" value="600" />
-		<!-- ADO - Bulk Copy BatchSize in rows (below 5000 to avoid Table locking) -->
-		<add key="API_ADO_BULKCOPY_BATCHSIZE" value="4999" />		
-	</AppSettings>
-	<connectionStrings>
-		<add name="defaultConnection" connectionString="Server=;Initial Catalog=;User ID=;Password=;Persist Security Info=False;Column Encryption Setting=enabled;" />
-	</connectionStrings>
-</configuration>
-```
+More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
 
 </details>
 
