@@ -65,7 +65,7 @@ Deserialize from JSON ignoring looping references. Returns `dynamic`
 | :--- | :--- | :--- | :--- | 
 |`input`  | String  |  | Input String  |
 
-**Return:** `dynamic`
+**Return:** `Object`
 
 <hr>
 
