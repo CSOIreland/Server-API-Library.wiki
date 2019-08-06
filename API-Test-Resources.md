@@ -1,6 +1,6 @@
 [Home](Home) / [Resources](Resources) / [API Test](API-Test-Resources)  
 
-### 1. Content of test\API.Test\packages.config file.
+### Content of test\API.Test\packages.config file.
 
 The **Server API Test** Solution need contain libraries references listed as below:
 
