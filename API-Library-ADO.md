@@ -1,6 +1,6 @@
 [Home](Home) / [API Library](API-Library) / [ADO](API-Library-ADO)
 
-### API Library ADO handle SQL Server. The  API Library ADO Methods list with Parameters, Return examples.
+### API Library ADO handle SQL Server. The  API Library ADO Methods list with Parameters.
 
 #### Configuration
 <details>
