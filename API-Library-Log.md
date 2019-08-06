@@ -10,157 +10,7 @@
 Configuration Log4Net - Details  
 </summary>  
 
-> ### 1. Configuration of Log variables at `App.config`: `Log4Net `.
-
-```java script
-<configuration>
-	</configSections>
-		<section name="log4net" type="log4net.Config.Log4NetConfigurationSectionHandler, log4net" />
-	</configSections>
-	
-        <log4net>
-		<root>
-			<!-- Set the level to ERROR for Live/UAT and ALL for TD-->
-			<level value="ALL"/>
-			<appender-ref ref="FileAppender"/>
-			<appender-ref ref="SmtpAppender"/>
-			<appender-ref ref="AdoNetAppender"/>
-		</root>
-	...
-	</log4net>
-</configuration>
-```
-
-> ### 2. Configuration of Log variables at `App.config`: `Log4Net` - `appender `- `FileAppender`.
-
-```java script
-<configuration>
-        <log4net>
-		...
-		<appender name="FileAppender" type="log4net.Appender.FileAppender">
-			<!-- Set threshold to ERROR for Live/UAT and ALL for TD-->
-			<threshold value="ALL"/>
-			<file type="log4net.Util.PatternString" value="Logs\Log4Net.[%processid].log"/>
-			<appendToFile value="true"/>
-			<layout type="log4net.Layout.PatternLayout">
-				<conversionPattern value="%date [%thread] %level %class.%method:%line - %message%newline"/>
-			</layout>
-			<lockingModel type="log4net.Appender.FileAppender+InterProcessLock" />
-		</appender>
-
-		</log4net>
-</configuration>
-```
-
-> ### 3. Configuration of Log variables at `App.config`: `Log4Net` - `appender `- `SmtpAppender`.
-
-```java script
-<configuration>
-        <log4net>
-		...
-
-		<appender name="SmtpAppender" type="log4net.Appender.SmtpAppender">
-			<!-- Set threshold to ERROR for Live/UAT and OFF for TD-->
-			<threshold value="OFF" />
-			<!-- List of coma separated emails for the recipients -->
-			<to value="" />
-			<!-- Email of the sender -->
-			<from value="" />
-			<!-- Email's subject -->
-			<subject type="log4net.Util.PatternString" value="Domain [Environment] - Error log" />
-			<!-- SMTP IP address -->
-			<smtpHost value="" />
-			<!-- SMTP IP port -->
-			<port value="25" />
-			<authentication value="Basic" />
-			<bufferSize value="1" />
-			<lossy value="true" />
-			<layout type="log4net.Layout.PatternLayout">
-				<conversionPattern value="%date [%thread] %level %class.%method:%line - %message%newline"/>
-			</layout>
-		</appender>
-
-        </log4net>
-</configuration>
-```
-
-> ### 4. Configuration of Log variables at `App.config`: `Log4Net` - `appender `- `AdoNetAppender`.
-
-```java script
-<configuration>
-        <log4net>
-		...
-
-		<appender name="AdoNetAppender" type="log4net.Appender.AdoNetAppender">
-			<!-- Set threshold to ERROR for Live/UAT and ALL for TD-->
-			<threshold value="ALL" />
-			<bufferSize value="1" />
-			<connectionType value="System.Data.SqlClient.SqlConnection, System.Data, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-			<connectionString value="Server=;Initial Catalog=;User ID=;Password=;Persist Security Info=False;Column Encryption Setting=enabled;" />
-			<commandText value="INSERT INTO TD_LOGGING ([LGG_DATETIME],[LGG_THREAD],[LGG_LEVEL],[LGG_CLASS],[LGG_METHOD],[LGG_LINE],[LGG_MESSAGE],[LGG_EXCEPTION]) VALUES (@Datetime,@Thread,@Level,@Class,@Method,@Line,@Message,@Exception)" />
-			<parameter>
-				<parameterName value="@Datetime" />
-				<dbType value="DateTime" />
-				<layout type="log4net.Layout.RawTimeStampLayout" />
-			</parameter>
-			<parameter>
-				<parameterName value="@Thread" />
-				<dbType value="String" />
-				<size value="8" />
-				<layout type="log4net.Layout.PatternLayout">
-					<conversionPattern value="%thread" />
-				</layout>
-			</parameter>
-			<parameter>
-				<parameterName value="@Level" />
-				<dbType value="String" />
-				<size value="8" />
-				<layout type="log4net.Layout.PatternLayout">
-					<conversionPattern value="%level" />
-				</layout>
-			</parameter>
-			<parameter>
-				<parameterName value="@Class" />
-				<dbType value="String" />
-				<size value="256" />
-				<layout type="log4net.Layout.PatternLayout">
-					<conversionPattern value="%class" />
-				</layout>
-			</parameter>
-			<parameter>
-				<parameterName value="@Method" />
-				<dbType value="String" />
-				<size value="256" />
-				<layout type="log4net.Layout.PatternLayout">
-					<conversionPattern value="%method" />
-				</layout>
-			</parameter>
-			<parameter>
-				<parameterName value="@Line" />
-				<dbType value="String" />
-				<size value="8" />
-				<layout type="log4net.Layout.PatternLayout">
-					<conversionPattern value="%line" />
-				</layout>
-			</parameter>
-			<parameter>
-				<parameterName value="@Message" />
-				<dbType value="String" />
-				<size value="-1" />
-				<layout type="log4net.Layout.PatternLayout">
-					<conversionPattern value="%message" />
-				</layout>
-			</parameter>
-			<parameter>
-				<parameterName value="@Exception" />
-				<dbType value="String" />
-				<size value="-1" />
-				<layout type="log4net.Layout.ExceptionLayout" />
-			</parameter>
-		</appender>
-        </log4net>
-</configuration>
-```
+More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
 
 </details>
 
@@ -172,8 +22,8 @@ Configuration Log4Net - Details
 | :--- | :--- | :--- | 
 |`Log.Instance.Info`  | Info | API Library|
 |`Log.Instance.Fatal`  | Fatal | API Library|
-|`Log.Instance.Debug`  | Debug | API Application|
-|`Log.Instance.Error`  | Error | API Application|
+|`Log.Instance.Debug`  | Debug | Application|
+|`Log.Instance.Error`  | Error | Application|
 
 #### Threshold of Logging
 
@@ -193,7 +43,6 @@ Configuration Log4Net - Details
    Log.Instance.Fatal("Fatal error found"); 
    Log.Instance.Error("Error found"); 
 ```
-
 
 <hr>
 
