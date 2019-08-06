@@ -98,38 +98,38 @@
 ```
 
   * #### API - JSONRPC
-  More details about API Library JSONRPC Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)  
+Details about API Library JSONRPC Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)  
 
   * #### API - Active Directory
 
-More details about API Library Active Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
+Details about API Library Active Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
 
   * #### API - ReCAPTCHA
 
-More details about API Library ReCAPTCHA Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
+Details about API Library ReCAPTCHA Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
 
   * #### API - eMail
 
-More details about API Library eMail Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
+Details about API Library eMail Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
  
   * #### API - ADO
 
-More details about API Library ADO Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
+Details about API Library ADO Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
 
   * #### API - MemCacheD
 
-More details about API Library MemCacheD Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)   
+Details about API Library MemCacheD Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)   
 
   * #### DB - Connection Strings 
 
-More details about API Library DB - Connection Strings Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)   
+Details about API Library DB - Connection Strings Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)   
 
 
   * #### CACHE - MemCacheD - `enyim`
 
-More details about API Library MemCacheD Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
+Details about API Library MemCacheD Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
 
 
  * #### LOGGING - Log4Net 
 
-More details about API Library Log4Net Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
+Details about API Library Log4Net Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
