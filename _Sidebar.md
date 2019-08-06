@@ -1,4 +1,5 @@
 * [Installation](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
+* [Resources](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Resources)  
 * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)  
 * [Structure](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Structure) 
 
