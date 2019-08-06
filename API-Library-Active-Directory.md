@@ -60,5 +60,5 @@ Checks if the user is authenticated against Active Directory.
 | :--- | :--- | :--- | :--- | 
 |`userPrincipal`  | String  |  |userPrincipal |
 
-**Return:** `Boolean`
+**Return:** `Boolean` (true or false)
 
