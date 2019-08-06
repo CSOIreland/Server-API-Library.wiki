@@ -1,6 +1,6 @@
 [Home](Home) / [Installation](Server-API-Library-Installation)  
 
-#### 1. The **Server API Library** Solution need to be compile and use as reference at The PxStat Application.
+#### 1. The **Server API Library** Solution need to be compile and use as reference at The Delivered Application.
 
 `API.Library` reference files:
 * API.Library.dll
