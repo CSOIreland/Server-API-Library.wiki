@@ -1,6 +1,6 @@
 [Home](Home) / [API Library](API-Library) / [Log](API-Library-Log)
 
-### API Library Log used for Logging application events. API Library Log implement the Log4Net. The  API Library Log Methods list with Parameters.
+### API Library Log use for Logging application events. API Library Log implement the Log4Net. The  API Library Log Methods list with Parameters.
 
 * Details about the Apache Log4Net framework at [Log4Net](https://logging.apache.org/log4net/)
 
