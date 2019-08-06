@@ -1,6 +1,6 @@
 [Home](Home) / [API Library](API-Library) / [Utility](API-Library-Utility)
 
-### API Library Utility various Utilities. The  API Library Utility Methods list with Parameters.
+### The API Library Utility Methods list with Parameters.
 
 <hr>
 
