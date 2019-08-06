@@ -10,28 +10,15 @@ Configuration- Details
 
 Configuration of ReCAPTCHA variables at `App.config`.
 
-```java script
-<configuration>
-	<AppSettings>
-		<!-- ReCAPTCHA - Switch on [TRUE] or off [FALSE] the ReCaptcha -->
-		<add key="API_RECAPTCHA_ENABLED" value="FALSE" />
-		<!-- ReCAPTCHA - URL -->
-		<add key="API_RECAPTCHA_URL" value="https://www.google.com/recaptcha/api/siteverify?secret={0}&amp;response={1}" />
-		<!-- ReCAPTCHA - Private Key -->
-		<add key="API_RECAPTCHA_PRIVATE_KEY" value="" />
-	</AppSettings>
-</configuration>
-```
+More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
+
+More details about ReCAPTCHA v2 at [ReCAPTCHA](https://developers.google.com/recaptcha/intro)
 
 </details>
 
 <hr>
 
 ## Validate
-<details>
-<summary>
-Validate - Details  
-</summary>  
 
 Validate the encoded response against the Google server. Returns `Bool`
 
@@ -45,5 +32,3 @@ Validate the encoded response against the Google server. Returns `Bool`
 |`encodedResponse`  | String  | Properties.Resources.ReCAPTCHA |default template  |
 
 **Return:** `Bool`
-
-</details>
