@@ -16,6 +16,23 @@ More details about **The Server API Library** Configuration at [Configuration](h
 
 <hr>
 
+## Instance
+
+Send an Log by using the default template. Returns `void`
+
+
+**Method:** `API.Log.Instance`
+
+**Parameters:** `N/A`
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`template`  | String  | Properties.Resources.Log |default template  |
+
+**Return:** `ILog`
+
+<hr>
+
 #### Levels of Logging
 
 | Logging code | Logging Level | Scope|  
@@ -70,19 +87,3 @@ CREATE TABLE [dbo].[TD_LOGGING](
 GO
 ```
 
-<hr>
-
-## Instance
-
-Send an Log by using the default template. Returns `void`
-
-
-**Method:** `API.Log.Instance`
-
-**Parameters:** `N/A`
-
-| Name | Type | Default | Description  |
-| :--- | :--- | :--- | :--- | 
-|`template`  | String  | Properties.Resources.Log |default template  |
-
-**Return:** `ILog`
