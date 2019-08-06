@@ -1,5 +1,6 @@
 * [Installation](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Installation)
 * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)  
+* [Structure](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Structure) 
 
 <details>  
 
@@ -7,8 +8,8 @@
 
   * [Home](Structure)
 
-  * [API Library](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Structure)  
-  * [API Test](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Structure)
+ 
+
 
 </details>
 
@@ -34,7 +35,7 @@
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test)
   * [API Test Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Configuration)
-
+  * [API Test Structure](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Structure)
   * Entities
 
      * [ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-ADO)
