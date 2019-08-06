@@ -1,6 +1,6 @@
 [Home](Home) / [Installation](API-Test-Installation)  
 
-#### 1. The **Server API Library** Solution need to be compile and use as reference at The API.Test Solution
+#### The **Server API Library** Solution need to be compile and use as reference at The API.Test Solution
 
 `API.Library` reference files:
 * API.Library.dll
