@@ -35,7 +35,7 @@ Open Connection to Data Base (`defaultConnection`).
 
 <hr>
 
-## Open Connection
+## OpenConnection
 
 Open Connection to Data Base.
 
@@ -52,7 +52,7 @@ Open Connection to Data Base.
 
 <hr>
 
-## Close Connection
+## CloseConnection
 
 Close Connection to Data Base.
 
@@ -68,7 +68,7 @@ Close Connection to Data Base.
 
 <hr>
 
-## Start Transaction
+## StartTransaction
 
 Start Transaction on active Data Base Connection.
 
@@ -88,7 +88,7 @@ More detail Snapshot Isolation Level SQL Server at [Snapshot Isolation Level SQL
 
 <hr>
 
-## Reset Transaction
+## ResetTransaction
 
 Reset Transaction on active Data Base Connection.
 
@@ -100,7 +100,7 @@ Reset Transaction on active Data Base Connection.
 
 <hr>
 
-## Commit Transaction
+## CommitTransaction
 
 Commit Transaction on active Data Base Connection.
 
@@ -112,7 +112,7 @@ Commit Transaction on active Data Base Connection.
 
 <hr>
 
-## Rollback Transaction
+## RollbackTransaction
 
 Rollback Transaction on active Data Base Connection.
 
