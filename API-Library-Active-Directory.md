@@ -74,6 +74,6 @@ Checks if the user is authenticated against Active Directory.
 | :--- | :--- | :--- | :--- | 
 |`userPrincipal`  | String  |  |userPrincipal |
 
-**Return:** `true` or `false`
+**Return:** `Boolean`
 
 </details>
