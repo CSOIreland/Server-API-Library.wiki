@@ -21,7 +21,7 @@ More details about **The Server API Library** Configuration at [Configuration](h
 
 ## Store_ADO
 
-`Store_ADO` is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). Returns `Bool`.
+`Store_ADO` is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO).
 
 **Method:** `API.MemCacheD.Store_ADO`
 
@@ -51,7 +51,7 @@ More details about **The Server API Library** Configuration at [Configuration](h
 
 ## Store_BSO
 
-`Store_BSO` is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of dervice calls (BSO). Returns `Bool`.
+`Store_BSO` is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of dervice calls (BSO). 
 
 **Method:** `API.MemCacheD.Store_BSO`
 
@@ -74,7 +74,7 @@ More details about **The Server API Library** Configuration at [Configuration](h
 
 ## CasRepositoryFlush
  
-Remove all the cached records stored into a Cas Repository. Returns `void`
+Remove all the cached records stored into a Cas Repository.
 
 **Method:** `API.MemCacheD.CasRepositoryFlush`
 
@@ -90,7 +90,7 @@ Remove all the cached records stored into a Cas Repository. Returns `void`
 
 ## Get_ADO
 
-`Get_ADO` get in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). Returns `MemCachedD_Value`.
+`Get_ADO` get in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO).
 
 **Method:** `API.MemCacheD.Get_ADO`
 
@@ -126,7 +126,7 @@ Remove all the cached records stored into a Cas Repository. Returns `void`
 
 ## Get_BSO
 
-`Get_BSO` get in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of service calls (BSO). Returns `MemCachedD_Value`.
+`Get_BSO` get in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of service calls (BSO). 
 
 **Method:** `API.MemCacheD.Get_BSO`
 
@@ -162,7 +162,7 @@ Remove all the cached records stored into a Cas Repository. Returns `void`
 
 ## Remove_ADO
 
-`Remove_ADO` remove in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). Returns `Bool`.
+`Remove_ADO` remove in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). 
 
 **Method:** `API.MemCacheD.Remove_ADO`
 
@@ -182,13 +182,13 @@ Remove all the cached records stored into a Cas Repository. Returns `void`
 |`value`  | `dynamic` |  | value|
 |`typeName`  | `string` |  | typeName|
 
-**Return:** `Bool`.
+**Return:** `Bool`
 
 <hr>
 
 ## Remove_BSO
 
-`Remove_BSO` remove in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of service calls (BSO). Returns `Bool`.
+`Remove_BSO` remove in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of service calls (BSO). 
 
 **Method:** `API.MemCacheD.Remove_BSO`
 
@@ -201,13 +201,13 @@ Remove all the cached records stored into a Cas Repository. Returns `void`
 |`methodName`  | String  | |Nethod Name|
 |`inputDTO`  | T| |input DTO Object|
 
-**Return:** `Bool`.
+**Return:** `Bool`
 
 <hr>
 
 ## FlushAll
 
-`FlushAll` remove all in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of Data base and service calls (ADO, BSO). Returns `void`.
+`FlushAll` remove all in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of Data base and service calls (ADO, BSO). 
 
 **Method:** `API.MemCacheD.FlushAll`
 
