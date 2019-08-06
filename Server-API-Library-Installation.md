@@ -9,8 +9,6 @@
 
 The files are located at folder `\src\API.Library\bin\Release`
 
-More details about The PxStat Server Code Configuration at [Server Code Configuration](https://github.com/CSOIreland/PxStat/wiki/Server-Code-Configuration)
-
 #### 2. The **Server API Library** Solution need to be compile and use as reference at The API.Test Solution
 
 Screen shot The API.Test Solution reference to `API.Library`
