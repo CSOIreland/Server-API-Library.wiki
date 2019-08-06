@@ -23,8 +23,9 @@
  <summary>Server API Test</summary>
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test)
-  * [API Test Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Configuration)
-  * [API Test Structure](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Structure)
+  * [Resources](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Resources)
+  * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Configuration)
+  * [Structure](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Structure)
   * Entities
 
      * [ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-ADO)
