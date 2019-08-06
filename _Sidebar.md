@@ -2,17 +2,6 @@
 * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)  
 * [Structure](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Structure) 
 
-<details>  
-
-<summary>Structure</summary>  
-
-  * [Home](Structure)
-
- 
-
-
-</details>
-
 <details>
 
  <summary>Server API Library Method</summary>
