@@ -24,8 +24,11 @@
  <summary>Server API Test</summary>
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test)
+
+  * [Structure](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Structure)
+  * [Installation](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Installation)
   * [Resources](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Resources)
   * [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Configuration)
-  * [Structure](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test-Structure)
+
  
 </details>
