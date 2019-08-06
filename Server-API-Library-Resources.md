@@ -1,4 +1,4 @@
-[Home](Home) / [Resources](Resources) / [API Library](Server-API-Library-Resources)  
+[Home](Home) / [Resources](Resources) 
 
 #### The **Server API Library** Solution need contain libraries references listed as below:
 
