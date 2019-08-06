@@ -10,39 +10,14 @@ Configuration - Details
 
 Configuration of Active Directory variables at `App.config`.
 
-```java script
-<configuration>
-	<AppSettings>
-		<!-- Active Directory - Domain -->
-		<add key="API_AD_DOMAIN" value="" />
-		<!-- Active Directory - Path -->
-		<add key="API_AD_PATH" value="" />
-		<!-- Active Directory - Username -->
-		<add key="API_AD_USERNAME" value="" />
-		<!-- Active Directory - Username -->
-		<add key="API_AD_PASSWORD" value="" />
-		<!-- Active Directory - Attribute for Username -->
-		<add key="API_AD_ATTRIBUTE_USERNAME" value="cn" />
-		<!-- Active Directory - Attribute for Email -->
-		<add key="API_AD_ATTRIBUTE_EMAIL" value="mail" />
-		<!-- Active Directory - Attribute for First Name -->
-		<add key="API_AD_ATTRIBUTE_FIRSTNAME" value="givenName" />
-		<!-- Active Directory - Attribute for Last Name -->
-		<add key="API_AD_ATTRIBUTE_LASTNAME" value="sn" />
-	</AppSettings>
-</configuration>
-```
+More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
 
 </details>
-
 
 <hr>
 
 ## Search
-<details>
-<summary>
-Search - Details  
-</summary>  
+
 Search for User at Active Directory in the configured Domain. Returns the Active Directory User.
 
 **Method:** `API.ActiveDirectory.Search`
@@ -55,15 +30,10 @@ Search for User at Active Directory in the configured Domain. Returns the Active
 
 **Return:** `The Active Directory User` or `null`
 
-</details>
-
 <hr>
 
 ## IsAuthenticated
-<details>
-<summary>
-IsAuthenticated - Details  
-</summary>  
+
 Checks if the user is authenticated against Active Directory.
 
 **Method:** `API.ActiveDirectory.IsAuthenticated`
@@ -76,4 +46,3 @@ Checks if the user is authenticated against Active Directory.
 
 **Return:** `Boolean`
 
-</details>
