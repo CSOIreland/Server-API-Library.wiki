@@ -1,6 +1,6 @@
 [Home](Home) / [API Library](API-Library) / [Active Directory](API-Library-Active-Directory)
 
-### API Library Active Directory to search User in the configured Domain. The  API Library Active Directory Methods list with Parameters, Return examples.
+### API Library Active Directory to search User in the configured Domain. The  API Library Active Directory Methods list with Parameters.
 
 #### Configuration
 <details>
