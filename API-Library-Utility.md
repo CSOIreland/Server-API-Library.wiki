@@ -2,8 +2,6 @@
 
 ### The API Library Utility Methods list with Parameters.
 
-<hr>
-
 ## GetMD5
 
 Generate the MD5 hash of the input parameter. Returns `String`
