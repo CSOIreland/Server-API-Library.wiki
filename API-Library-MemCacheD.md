@@ -68,22 +68,6 @@ More details about **The Server API Library** Configuration at [Configuration](h
 |`validFor`  | TimeSpan| new TimeSpan(0) | Valid For Time Period |
 |`repository`  | String  | null| Repository|
 
-**Repository constans definition at `PxStat` => \Resources\Constants.cs:** 
-
-```java script
-        C_CAS_NAVIGATION_READ = "PxStat.System.Navigation.Navigation_API.Read";
-        C_CAS_NAVIGATION_SEARCH = "PxStat.System.Navigation.Navigation_API.Search";
-        C_CAS_DATA_CUBE_READ_DATASET = "PxStat.Data.Cube_API.ReadDataset";
-        C_CAS_DATA_COMPARE_READ_AMENDMENT = "PxStat.Data.Compare_API.ReadAmendment";
-        C_CAS_DATA_COMPARE_READ_DELETION = "PxStat.Data.Compare_API.ReadDeletion";
-        C_CAS_DATA_COMPARE_READ_ADDITION = "PxStat.Data.Compare_API.ReadAddition";
-        C_CAS_DATA_COMPARE_READ_PREVIOUS_RELEASE = "PxStat.Data.Compare_API.ReadPreviousRelease";
-        C_CAS_DATA_CUBE_READ_METADATA = "PxStat.Data.Cube_API.ReadMetadata";
-        C_CAS_DATA_READ_PRE_DATASET = "PxStat.Data.Cube_API.ReadPreDataset";
-        C_CAS_DATA_READ_PRE_METADATA = "PxStat.Data.Cube_API.ReadPreMetadata";
-        C_CAS_DATA_CUBE_READ_COLLECTION = "PxStat.Data.Cube_API.ReadCollection";
-```
-
 **Return:** `Bool`
 
 <hr>
