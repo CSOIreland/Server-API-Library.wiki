@@ -178,7 +178,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 
  * #### LOGGING - Log4Net 
 
-More details about API Library MemCacheD at [API Library Logging]https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Log)
+More details about API Library MemCacheD at [API Library Logging](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Log)
 
 ```xml
 <configuration>
