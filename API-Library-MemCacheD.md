@@ -4,7 +4,6 @@
 
 * MemCacheD following specifications at [MemCacheD Specification](https://memcached.org/).
 * [GitHub Enyim Memcached](https://github.com/enyim/EnyimMemcached)
-* [GitHub Enyim Memcached Wiki](https://github.com/enyim/EnyimMemcached/wiki)
 
 #### Configuration
 <details>
@@ -14,37 +13,13 @@ Configuration - Details
 
 Configuration of MemCacheD variables at `App.config`.
 
-```java script
-<configuration>
-	<AppSettings>
-		<!-- MemCacheD - Switch on [TRUE] or off [FALSE] the MemCacheD -->
-		<add key="API_MEMCACHED_ENABLED" value="FALSE" />
-		<!-- MemCacheD - Maximum validity in number of seconds that MemCacheD can handle (30 days = 2592000) -->
-		<add key="API_MEMCACHED_MAX_VALIDITY" value="2592000" />
-		<!-- MemCacheD - Salsa code to isolate the cache records form other applications or environments -->
-		<add key="API_MEMCACHED_SALSA" value="subdomain.domain.extension" />		
-	</AppSettings>
-	<enyim.com>
-		<memcached protocol="Binary">
-			<servers>
-				<!-- N.B. Make sure you use the same ordering of nodes in every configuration you have -->
-				<add address="" port="11211" />
-			</servers>
-			<socketPool minPoolSize="10" maxPoolSize="20" connectionTimeout="00:00:10" deadTimeout="00:00:10" />
-		</memcached>
-	</enyim.com>
-</configuration>
-```
+More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
 
 </details>
 
 <hr>
 
 ## Store_ADO
-<details>
-<summary>
-Store_ADO - Details  
-</summary>  
 
 `Store_ADO` is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). Returns `Bool`.
 
@@ -72,15 +47,9 @@ Store_ADO - Details
 
 **Return:** `Bool`
 
-</details>
-
 <hr>
 
 ## Store_BSO
-<details>
-<summary>
-Store_BSO - Details  
-</summary>  
 
 `Store_BSO` is an in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of dervice calls (BSO). Returns `Bool`.
 
@@ -123,18 +92,11 @@ Store_BSO - Details
 MemCacheD.Store_BSO<dynamic>("PxStat.Data", "Cube_API", "ReadCollection", theCubeDTO, theResponse.data, new DateTime(), Resources.Constants.C_CAS_DATA_CUBE_READ_COLLECTION);
 ```
 
-</details>
-
 <hr>
 
-## Cas Repository Flush
-<details>
-<summary>
-Cas Repository Flush - Details  
-</summary>  
-
+## CasRepositoryFlush
+ 
 Remove all the cached records stored into a Cas Repository. Returns `void`
-
 
 **Method:** `API.MemCacheD.CasRepositoryFlush`
 
@@ -152,15 +114,9 @@ Remove all the cached records stored into a Cas Repository. Returns `void`
 MemCacheD.CasRepositoryFlush(Resources.Constants.C_CAS_DATA_COMPARE_READ_ADDITION + latestRelease.RlsCode);
 ```
 
-</details>
-
 <hr>
 
 ## Get_ADO
-<details>
-<summary>
-Get_ADO - Details  
-</summary>  
 
 `Get_ADO` get in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). Returns `MemCachedD_Value`.
 
@@ -194,15 +150,9 @@ Get_ADO - Details
 |`hasData`  | Bool| false|Has Data Indicator|
 |`data`  | dynamic| null| Data|
 
-</details>
-
 <hr>
 
 ## Get_BSO
-<details>
-<summary>
-Get_BSO - Details  
-</summary>  
 
 `Get_BSO` get in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of service calls (BSO). Returns `MemCachedD_Value`.
 
@@ -242,15 +192,9 @@ Get_BSO - Details
 MemCachedD_Value cache = MemCacheD.Get_BSO<dynamic>("PxStat.Data", "Cube_API", "ReadDataset", DTO);
 ```
 
-</details>
-
 <hr>
 
 ## Remove_ADO
-<details>
-<summary>
-Remove_ADO - Details  
-</summary>  
 
 `Remove_ADO` remove in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of database calls (ADO). Returns `Bool`.
 
@@ -274,15 +218,9 @@ Remove_ADO - Details
 
 **Return:** `Bool`.
 
-</details>
-
 <hr>
 
 ## Remove_BSO
-<details>
-<summary>
-Remove_BSO - Details  
-</summary>  
 
 `Remove_BSO` remove in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of service calls (BSO). Returns `Bool`.
 
@@ -305,15 +243,9 @@ Remove_BSO - Details
 MemCacheD.Remove_BSO<dynamic>("PxStat.Security", "Account_API", "ReadCurrentAccesss", DTO.CcnUsername);
 ```
 
-</details>
-
 <hr>
 
 ## FlushAll
-<details>
-<summary>
-FlushAll - Details  
-</summary>  
 
 `FlushAll` remove all in-memory key-value store for small chunks of arbitrary data (strings, objects) from results of Data base and service calls (ADO, BSO). Returns `void`.
 
@@ -322,5 +254,3 @@ FlushAll - Details
 **Parameters:** `N/A`
 
 **Return:** `void`.
-
-</details>
