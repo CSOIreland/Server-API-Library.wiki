@@ -3,16 +3,6 @@
 
 <details>  
 
-<summary>Configuration</summary>  
-
-  * [Home](Configuration)
-
- 
-
-</details>
-
-<details>  
-
 <summary>Structure</summary>  
 
   * [Home](Structure)
