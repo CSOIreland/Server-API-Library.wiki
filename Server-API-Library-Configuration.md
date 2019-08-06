@@ -1,25 +1,6 @@
 [Home](Home) / [Configuration](Configuration) / [API Library](Server-API-Library-Configuration)  
 
-#### 1. The **Server API Library** Solution need contain libraries references listed as below:
-
-`\src\API.Library\packages.config`
-
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<packages>
-  <package id="EnyimMemcached" version="2.16.0" targetFramework="net472" />
-  <package id="FluentValidation" version="8.4.0" targetFramework="net472" />
-  <package id="HtmlAgilityPack" version="1.11.7" targetFramework="net472" />
-  <package id="log4net" version="2.0.8" targetFramework="net472" />
-  <package id="Newtonsoft.Json" version="12.0.2" targetFramework="net472" />
-  <package id="System.Collections.Concurrent" version="4.3.0" targetFramework="net472" />
-  <package id="System.ComponentModel.Annotations" version="4.5.0" targetFramework="net472" />
-  <package id="System.ComponentModel.Primitives" version="4.3.0" targetFramework="net472" />
-  <package id="System.ValueTuple" version="4.5.0" targetFramework="net472" />
-</packages>
-```
-
-### 2. Solution App.config - Configuration
+### Solution App.config - Configuration
 
 #### `src\API.Library\App.config` entries listed as below:
 
