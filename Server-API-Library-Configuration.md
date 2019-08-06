@@ -230,7 +230,7 @@ More details about API Library MemCacheD at [API Library Logging]https://github.
       <threshold value="ALL" />
       <bufferSize value="1" />
       <connectionType value="System.Data.SqlClient.SqlConnection, System.Data, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-      <connectionString value="Server=3.9.2.54;Initial Catalog=pxstat.td12;User ID=pxstat;Password=pxstat;Persist Security Info=False;Column Encryption Setting=enabled;" />
+      <connectionString value="Server=X.X.X.XX;Initial Catalog=XXX.XXX;User ID=XXX;Password=XXX;Persist Security Info=False;Column Encryption Setting=enabled;" />
       <commandText value="INSERT INTO TD_LOGGING ([LGG_DATETIME],[LGG_THREAD],[LGG_LEVEL],[LGG_CLASS],[LGG_METHOD],[LGG_LINE],[LGG_MESSAGE],[LGG_EXCEPTION]) VALUES (@Datetime,@Thread,@Level,@Class,@Method,@Line,@Message,@Exception)" />
       <parameter>
         <parameterName value="@Datetime" />
