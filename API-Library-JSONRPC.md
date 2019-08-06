@@ -2,10 +2,8 @@
 
 ### The JSONRPC API library. JSON-RPC is a stateless, light-weight remote procedure call (RPC) protocol. 
 * JSON RPC API following specifications at [JSON RPC Specification](http://www.jsonrpc.org/specification). 
-* [Client Making an API Request](https://github.com/CSOIreland/PxStat/wiki/Client-Making-an-API-Request)
 
 The  API Library JSONRPC Methods list with Parameters, Return examples.
-
 
 #### Configuration
 <details>
