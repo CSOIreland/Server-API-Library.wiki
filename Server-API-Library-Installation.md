@@ -1,13 +1,13 @@
 [Home](Home) / [Installation](Server-API-Library-Installation)  
 
-### The PxStat Application Server API Library
-
 #### 1. The **Server API Library** Solution need to be compile and use as reference at The PxStat Application.
 
 `API.Library` reference files:
 * API.Library.dll
 * API.Library.dll.config
 * API.Library.pdb
+
+The files are located at folder `\src\API.Library\bin\Release`
 
 More details about The PxStat Server Code Configuration at [Server Code Configuration](https://github.com/CSOIreland/PxStat/wiki/Server-Code-Configuration)
 
