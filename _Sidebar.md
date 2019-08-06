@@ -4,7 +4,7 @@
 
 <details>
 
- <summary>Server API Library Method</summary>
+ <summary>Method</summary>
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library)
 
