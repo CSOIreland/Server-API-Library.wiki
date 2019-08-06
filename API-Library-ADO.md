@@ -190,14 +190,7 @@ Execute Bulk Copy on active Data Base Connection.
 |`SourceColumn`  | `int` |  | Source Column|
 |`SourceOrdinal`  | `string` |  | Source Ordinal|
 
-<details>
-<summary>
-`SqlBulkCopyOptions` enum Parameter - Details  
-</summary>  
-
 More details about the SqlBulkCopyOptions Enum at [SqlBulkCopyOptions Enum](https://docs.microsoft.com/en-us/dotnet/api/system.data.sqlclient.sqlbulkcopyoptions?view=netframework-4.8&viewFallbackFrom=netframework-4.72)
-
-</details>
 
 **Return:** `void`.
 
@@ -205,11 +198,7 @@ More details about the SqlBulkCopyOptions Enum at [SqlBulkCopyOptions Enum](http
 
 <hr>
 
-## Execute Reader Procedure
-<details>
-<summary>
-Execute Reader Procedure - Details  
-</summary>  
+## ExecuteReaderProcedure
 
 Execute Reader Procedure on active Data Base Connection.
 
@@ -241,15 +230,9 @@ Execute Reader Procedure on active Data Base Connection.
 |`meta`  | Array[`dynamic`]|  | meta object|
 |`data`  | Array[`dynamic`]|  | data object|
 
-</details>
-
 <hr>
 
 ## Dispose
-<details>
-<summary>
-Dispose - Details  
-</summary>  
 
 Dispose all resources and close Data Base Connection.
 
@@ -258,5 +241,3 @@ Dispose all resources and close Data Base Connection.
 **Parameters:** `N/A`
 
 **Return:** `void`.
-
-</details>
