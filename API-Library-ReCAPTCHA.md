@@ -31,4 +31,4 @@ Validate the encoded response against the Google server. Returns `Bool`
 | :--- | :--- | :--- | :--- | 
 |`encodedResponse`  | String  | Properties.Resources.ReCAPTCHA |default template  |
 
-**Return:** `Bool`
+**Return:** `Boolean` (true or false)
