@@ -1,4 +1,4 @@
-[Home](Home) / [Structure](Structure) / [API Library](Server-API-Library-Structure)
+[Home](Home) / [Structure](Structure)
 
 The **API Library** has the following folder structure:
 
