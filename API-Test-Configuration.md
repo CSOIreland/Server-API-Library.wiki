@@ -96,40 +96,17 @@
   ...
 </configuration>
 ```
+  * ### Additional # API Test Configuration
+Details about Configuration listed below at API Library Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
 
-  * #### API - JSONRPC
-Details about API Library JSONRPC Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)  
-
-  * #### API - Active Directory
-
-Details about API Library Active Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
-
-  * #### API - ReCAPTCHA
-
-Details about API Library ReCAPTCHA Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
-
-  * #### API - eMail
-
-Details about API Library eMail Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
- 
-  * #### API - ADO
-
-Details about API Library ADO Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
-
-  * #### API - MemCacheD
-
-Details about API Library MemCacheD Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)   
-
-  * #### DB - Connection Strings 
-
-Details about API Library DB - Connection Strings Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)   
+    * API - JSONRPC
+    * API - Active Directory
+    * API - ReCAPTCHA
+    * API - eMail
+    * API - ADO
+    * API - MemCacheD
+    * DB - Connection Strings 
+    * CACHE - MemCacheD - `enyim`
+    * LOGGING - Log4Net 
 
 
-  * #### CACHE - MemCacheD - `enyim`
-
-Details about API Library MemCacheD Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
-
-
- * #### LOGGING - Log4Net 
-
-Details about API Library Log4Net Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration) 
