@@ -4,6 +4,8 @@
 
 `\src\API.Library\packages.config`
 
+The `packages.config` is the NuGet Package Manager file that maintains a flat list of all dependencies in the project, including the dependencies of other installed packages. Installed or restored packages are stored in a packages folder.
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <packages>
@@ -18,3 +20,10 @@
   <package id="System.ValueTuple" version="4.5.0" targetFramework="net472" />
 </packages>
 ```
+
+### NuGet Package Manager ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
+
+NuGet is the package manager for .NET. The NuGet client tools provide the ability to produce and consume packages. The NuGet Gallery is the central package repository used by all package authors and consumers.
+
+* NuGet Package Manager <a href="https://www.nuget.org/" target="_blank">NuGet Package Manager</a>
+* NuGet Package Manager Download <a href="https://www.nuget.org/downloads" target="_blank">Download NuGet Package Manager </a>
