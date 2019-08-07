@@ -25,5 +25,5 @@ The `packages.config` is the NuGet Package Manager file that maintains a flat li
 
 NuGet is the package manager for .NET. The NuGet client tools provide the ability to produce and consume packages. The NuGet Gallery is the central package repository used by all package authors and consumers.
 
-* NuGet Package Manager <a href="https://www.nuget.org/" target="_blank">NuGet Package Manager</a>
-* NuGet Package Manager Download <a href="https://www.nuget.org/downloads" target="_blank">Download NuGet Package Manager </a>
+* NuGet Package Manager: [NuGet Package Manager](https://www.nuget.org/)
+* NuGet Package Manager Download: [Download NuGet Package Manager](https://www.nuget.org/downloads)
