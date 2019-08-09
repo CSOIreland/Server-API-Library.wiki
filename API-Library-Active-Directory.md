@@ -3,16 +3,11 @@
 ### API Library Active Directory to search User in the configured Domain. The  API Library Active Directory Methods list with Parameters.
 
 #### Configuration
-<details>
-<summary>
-Configuration - Details  
-</summary>  
 
 Configuration of Active Directory variables at `App.config`.
 
-More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
+More details about **The Server API Library** Configuration at [Configuration API - Active Directory](Server-API-Library-Configuration#API-Active-Directory)
 
-</details>
 
 <hr>
 
