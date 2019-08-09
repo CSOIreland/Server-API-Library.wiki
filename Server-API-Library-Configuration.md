@@ -4,7 +4,7 @@
 
 #### `src\API.Library\App.config` entries listed as below:
 
-  id="API-JSONRPC">API - JSONRPC</a>
+ * #### <a id="API-JSONRPC">API - JSONRPC</a>
 
   More details about API Library JSONRPC at [API Library JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-JSONRPC)
 
@@ -22,7 +22,7 @@
 </configuration>
 ```
 
-  * #### API - Active Directory
+ * #### <a id="API-Active-Directory">API - Active Directory</a>
 
 More details about API Library Active Directory at [API Library Active Directory](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Active-Directory)
 
@@ -43,7 +43,7 @@ More details about API Library Active Directory at [API Library Active Directory
 </configuration>
 ```
 
-  * #### API - ReCAPTCHA
+  * #### <a id="ReCAPTCHA">ReCAPTCHA</a>
 
 More details about API Library ReCAPTCHA at [API Library ReCAPTCHA](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-ReCAPTCHA)
 
@@ -64,6 +64,7 @@ More details about API Library ReCAPTCHA at [API Library ReCAPTCHA](https://gith
 ```
 
   * #### API - eMail
+  * #### <a id="API-eMail">API - eMail</a>
 
 More details about API Library eMail at [API Library eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail)
 
@@ -100,7 +101,7 @@ More details about API Library eMail at [API Library eMail](https://github.com/C
 </configuration>
 ```
 
-  * #### API - ADO
+  * #### <a id="API-ADO">API - ADO</a>
 
 More details about API Library ADO at [API Library ADO](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-ADO)
 
@@ -122,7 +123,7 @@ More details about API Library ADO at [API Library ADO](https://github.com/CSOIr
 </configuration>
 ```
 
-  * #### API - MemCacheD
+  * #### <a id="API-MemCacheD">API - MemCacheD</a>
 
 More details about API Library MemCacheD at [API Library MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-MemCacheD)
 
@@ -142,7 +143,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 </configuration>
 ```
 
-  * #### DB - Connection Strings 
+  * #### <a id="DB-Connection-Strings">DB - Connection Strings</a>
 
 ```xml
 <configuration>
@@ -156,7 +157,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 </configuration>
 ```
 
-  * #### CACHE - MemCacheD - `enyim`
+  * #### <a id="CACHE-MemCacheD-enyim">CACHE - MemCacheD - `enyim`</a>
 
 More details about API Library MemCacheD at [API Library MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-MemCacheD)
 
@@ -177,7 +178,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 </configuration>
 ```
 
- * #### LOGGING - Log4Net 
+  * #### <a id="LOGGING-Log4Net">LOGGING - Log4Net</a>
 
 More details about API Library MemCacheD at [API Library Logging](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Log)
 
@@ -298,7 +299,3 @@ More details about API Library MemCacheD at [API Library Logging](https://github
   ...
 </configuration>
 ```
-
-
-
-#### <a id="LOGGING-Log4Net">LOGGING-Log4Net</a>
