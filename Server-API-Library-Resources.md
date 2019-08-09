@@ -27,3 +27,8 @@ NuGet is the package manager for .NET. The NuGet client tools provide the abilit
 
 * NuGet Package Manager: [NuGet Package Manager](https://www.nuget.org/)
 * NuGet Package Manager Download: [Download NuGet Package Manager](https://www.nuget.org/downloads)
+
+
+***
+
+More details about the **Server API Library** at [Server API Library](https://github.com/CSOIreland/Server-API-Library/wiki).
