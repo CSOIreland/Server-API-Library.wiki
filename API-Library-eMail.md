@@ -4,15 +4,9 @@
 
 #### Configuration
 
-
-<details>
-<summary>
-Configuration - Details  
-</summary>  
-
 Configuration of Email variables at `App.config`.
 
-More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
+More details about **The Server API Library** Configuration at [Configuration API - eMail](Server-API-Library-Configuration#API-eMail)
 
 </details>
 
