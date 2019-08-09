@@ -21,7 +21,7 @@
 </details>
 
 <details>
- <summary>Server API Test</summary>
+ <summary>Test</summary>
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Test)
 
