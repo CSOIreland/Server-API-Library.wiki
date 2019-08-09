@@ -9,9 +9,10 @@
 
 Configuration of MemCacheD variables at `App.config`.
 
-More details about **The Server API Library** Configuration at [Configuration API - MemCacheD](Server-API-Library-Configuration#API-MemCacheD)
+More details about **The Server API Library** Configuration at:
+* [Configuration API - MemCacheD](Server-API-Library-Configuration#API-MemCacheD)
 
-More details about **The Server API Library** Configuration at [Configuration API - CACHE - MemCacheD - `enyim`](Server-API-Library-Configuration#API-CACHE-MemCacheD-enyim)
+* [Configuration API - CACHE - MemCacheD - `enyim`](Server-API-Library-Configuration#API-CACHE-MemCacheD-enyim)
 
 </details>
 
