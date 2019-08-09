@@ -1,12 +1,11 @@
 [Home](Home) / [Configuration](Configuration) 
 
-[LINK](Server-API-Library-Configuration#LOGGING-Log4Net)
-
 ### Solution App.config - Configuration
 
 #### `src\API.Library\App.config` entries listed as below:
 
-  * #### API - JSONRPC
+  id="API-JSONRPC">API - JSONRPC</a>
+
   More details about API Library JSONRPC at [API Library JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-JSONRPC)
 
 ```xml
