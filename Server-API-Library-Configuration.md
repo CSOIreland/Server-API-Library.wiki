@@ -1,6 +1,6 @@
 [Home](Home) / [Configuration](Configuration) 
 
-[LINK](Configuration#LOGGING-Log4Net)
+[LINK](#LOGGING-Log4Net)
 
 ### Solution App.config - Configuration
 
