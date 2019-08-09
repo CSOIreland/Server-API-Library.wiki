@@ -5,16 +5,10 @@
 More details about ReCAPTCHA v2 at [ReCAPTCHA](https://developers.google.com/recaptcha/intro)
 
 #### Configuration
-<details>
-<summary>
-Configuration- Details  
-</summary>  
 
 Configuration of ReCAPTCHA variables at `App.config`.
 
-More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
-
-</details>
+More details about **The Server API Library** Configuration at [Configuration API - ReCAPTCHA](Server-API-Library-Configuration#API-ReCAPTCHA)
 
 <hr>
 
