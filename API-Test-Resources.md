@@ -1,4 +1,4 @@
-[Home](Home) / [Resources](Resources) / [API Test](API-Test-Resources)  
+[Home](Home) / [API Test](API-Test) / [Resources](API-Test-Resources)
 
 ### Content of test\API.Test\packages.config file.
 
