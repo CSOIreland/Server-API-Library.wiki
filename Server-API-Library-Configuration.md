@@ -1,8 +1,12 @@
 [Home](Home) / [Configuration](Configuration) 
 
-[LINK](# LOGGING - Log4Net )
-[LINK](#LOGGING - Log4Net )
-[LINK](LOGGING - Log4Net )
+[LINK](#LOGGING-Log4Net)
+
+[LINK](# LOGGING - Log4Net)  
+
+[LINK](#LOGGING - Log4Net)  
+
+[LINK](LOGGING - Log4Net)  
 
 
 
