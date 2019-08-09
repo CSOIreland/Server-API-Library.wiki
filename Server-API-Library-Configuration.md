@@ -1,6 +1,6 @@
 [Home](Home) / [Configuration](Configuration) 
 
-[Read our installation guide](Configuration#LOGGING)
+[Read our installation guide](#LOGGING)
 
 ### Solution App.config - Configuration
 
