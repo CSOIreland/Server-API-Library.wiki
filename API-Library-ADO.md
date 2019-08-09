@@ -3,14 +3,10 @@
 ### API Library ADO handle SQL Server. The  API Library ADO Methods list with Parameters.
 
 #### Configuration
-<details>
-<summary>
-Configuration - Details  
-</summary>  
 
 Configuration of ADO variables at `App.config`.
 
-More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
+More details about **The Server API Library** Configuration at [Configuration API - ADO](Server-API-Library-Configuration#API-ADO)
 
 </details>
 
