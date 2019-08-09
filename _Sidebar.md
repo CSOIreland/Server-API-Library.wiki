@@ -5,7 +5,7 @@
 
 <details>
 
- <summary>Method</summary>
+ <summary>Methods</summary>
 
   * [Home](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library)
 
