@@ -2,14 +2,6 @@
 
 [LINK](#LOGGING-Log4Net)
 
-[LINK](# LOGGING - Log4Net)  
-
-[LINK](#LOGGING - Log4Net)  
-
-[LINK](LOGGING - Log4Net)  
-
-
-
 ### Solution App.config - Configuration
 
 #### `src\API.Library\App.config` entries listed as below:
@@ -308,4 +300,6 @@ More details about API Library MemCacheD at [API Library Logging](https://github
 </configuration>
 ```
 
-#LOGGING-Log4Net
+
+
+#### <a name="LOGGING-Log4Net">LOGGING-Log4Net</a>
