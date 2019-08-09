@@ -43,7 +43,7 @@ More details about API Library Active Directory at [API Library Active Directory
 </configuration>
 ```
 
-  * #### <a id="ReCAPTCHA">ReCAPTCHA</a>
+  * #### <a id="API-ReCAPTCHA">API - ReCAPTCHA</a>
 
 More details about API Library ReCAPTCHA at [API Library ReCAPTCHA](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-ReCAPTCHA)
 
