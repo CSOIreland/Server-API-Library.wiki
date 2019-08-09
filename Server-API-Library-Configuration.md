@@ -307,3 +307,5 @@ More details about API Library MemCacheD at [API Library Logging](https://github
   ...
 </configuration>
 ```
+
+#LOGGING-Log4Net
