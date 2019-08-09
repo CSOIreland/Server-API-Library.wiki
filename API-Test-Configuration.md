@@ -1,6 +1,22 @@
 [Home](Home) / [Configuration](Configuration) / [API Test](API-Test-Configuration)  
 
-### 1. Solution web.config - Configuration
+#### 1. Solution Server API Library reference
+
+The **Server API Library** Solution need to be compile and use as reference at The API.Test Solution
+
+`API.Library` reference files:
+* API.Library.dll
+* API.Library.dll.config
+* API.Library.pdb
+
+The **Server API Library** files are located at folder `\src\API.Library\bin\Release`
+
+Screen shot The API.Test Solution reference to `API.Library`
+
+![image](https://user-images.githubusercontent.com/5030226/62124481-40ad2780-b2c2-11e9-8a85-ffd95532c855.png)
+
+
+### 2. Solution web.config - Configuration
 
 **Each Deployment environment have specific `test\API.Test\Web.config` file:**
 * `test\API.Test\Web.config` - Development environment  (Debug)
@@ -108,5 +124,6 @@ Details about Configuration listed below at API Library Configuration at [Config
     * DB - Connection Strings 
     * CACHE - MemCacheD - `enyim`
     * LOGGING - Log4Net 
+    * etc...
 
 
