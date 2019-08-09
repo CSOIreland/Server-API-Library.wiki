@@ -1,4 +1,4 @@
-[Home](Home) / [Configuration](Configuration) / [Configuration](API-Test-Configuration)  
+[Home](Home) / [API Test](API-Test) / [Configuration](API-Test-Configuration)  
 
 ### 1. Solution Server API Library reference
 
