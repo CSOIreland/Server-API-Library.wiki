@@ -1,5 +1,7 @@
 [Home](Home) / [Configuration](Configuration) 
 
+[Read our installation guide](Configuration#LOGGING)
+
 ### Solution App.config - Configuration
 
 #### `src\API.Library\App.config` entries listed as below:
