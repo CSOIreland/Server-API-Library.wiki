@@ -299,3 +299,7 @@ More details about API Library MemCacheD at [API Library Logging](https://github
   ...
 </configuration>
 ```
+
+***
+
+More details about the **Server API Library** at [Server API Library](https://github.com/CSOIreland/Server-API-Library/wiki).
