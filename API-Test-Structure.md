@@ -1,4 +1,4 @@
-[Home](Home) / [API Test](API-Test) / [API Test](API-Test-Structure)
+[Home](Home) / [API Test](API-Test) / [Structure](API-Test-Structure)
 
 The **API Test** has the following folder structure:
 
