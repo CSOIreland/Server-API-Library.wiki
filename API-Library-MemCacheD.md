@@ -6,14 +6,12 @@
 * GitHub Enyim Memcached at [GitHub Enyim Memcached](https://github.com/enyim/EnyimMemcached)
 
 #### Configuration
-<details>
-<summary>
-Configuration - Details  
-</summary>  
 
 Configuration of MemCacheD variables at `App.config`.
 
-More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
+More details about **The Server API Library** Configuration at [Configuration API - MemCacheD](Server-API-Library-Configuration#API-MemCacheD)
+
+More details about **The Server API Library** Configuration at [Configuration API - CACHE - MemCacheD - `enyim`](Server-API-Library-Configuration#API-CACHE-MemCacheD-enyim)
 
 </details>
 
