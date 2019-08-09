@@ -5,14 +5,10 @@
 * Details about the Apache Log4Net framework at [Log4Net](https://logging.apache.org/log4net/)
 
 #### Configuration Log4Net
-<details>
-<summary>
-Configuration Log4Net - Details  
-</summary>  
 
-More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
+More details about **The Server API Library** Configuration at [Configuration API - LOGGING - Log4Net](Server-API-Library-Configuration#API-LOGGING-Log4Net)
 
-</details>
+
 
 <hr>
 
