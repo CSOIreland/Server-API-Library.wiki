@@ -63,7 +63,6 @@ More details about API Library ReCAPTCHA at [API Library ReCAPTCHA](https://gith
 </configuration>
 ```
 
-  * #### API - eMail
   * #### <a id="API-eMail">API - eMail</a>
 
 More details about API Library eMail at [API Library eMail](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-eMail)
