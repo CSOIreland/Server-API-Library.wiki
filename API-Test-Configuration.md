@@ -1,6 +1,6 @@
 [Home](Home) / [Configuration](Configuration) / [API Test](API-Test-Configuration)  
 
-#### 1. Solution Server API Library reference
+### 1. Solution Server API Library reference
 
 The **Server API Library** Solution need to be compile and use as reference at The API.Test Solution
 
