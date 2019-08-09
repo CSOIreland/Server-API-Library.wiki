@@ -6,21 +6,11 @@
 The  API Library JSONRPC Methods list with Parameters.
 
 #### Configuration
-<details>
-<summary>
-Configuration - Details  
-</summary>  
+
 
 Configuration of JSONRPC variables at `App.config`.
 
-More details about **The Server API Library** Configuration at [Configuration](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration)
-
-Configuration at [Configuration API - JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/Server-API-Library-Configuration#API-JSONRPC)
-
-Configuration at [Configuration API - JSONRPC](Server-API-Library-Configuration#API-JSONRPC)
-
-</details>
-
+More details about **The Server API Library** Configuration at [Configuration API - JSONRPC](Server-API-Library-Configuration#API-JSONRPC)
 
 <hr>
 
