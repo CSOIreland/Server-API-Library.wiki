@@ -143,7 +143,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 </configuration>
 ```
 
-  * #### <a id="DB-Connection-Strings">DB - Connection Strings</a>
+  * #### <a id="API-DB-Connection-Strings">API - DB - Connection Strings</a>
 
 ```xml
 <configuration>
@@ -157,7 +157,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 </configuration>
 ```
 
-  * #### <a id="CACHE-MemCacheD-enyim">CACHE - MemCacheD - `enyim`</a>
+  * #### <a id="API-CACHE-MemCacheD-enyim">API - CACHE - MemCacheD - `enyim`</a>
 
 More details about API Library MemCacheD at [API Library MemCacheD](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-MemCacheD)
 
@@ -178,7 +178,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 </configuration>
 ```
 
-  * #### <a id="LOGGING-Log4Net">LOGGING - Log4Net</a>
+  * #### <a id="API-LOGGING-Log4Net">API - LOGGING - Log4Net</a>
 
 More details about API Library MemCacheD at [API Library Logging](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Log)
 
