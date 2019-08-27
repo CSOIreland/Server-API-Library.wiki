@@ -27,3 +27,20 @@ Send an Email by using the default template. Returns `void`
 |`template`  | String  | Properties.Resources.eMail |default template  |
 
 **Return:** `void`
+
+## ParseTemplate
+
+Parse a Template located in Properties.Resources
+
+
+**Method:** `API.eMail.ParseTemplate`
+
+**Parameters:** 
+
+| Name | Type | Default | Description  |
+| :--- | :--- | :--- | :--- | 
+|`template`  | String  | Properties.Resources.eMail |default template  |
+|`List`  | Object  |  |Dictionary Key Value Pair  |
+
+
+**Return:** `string`
