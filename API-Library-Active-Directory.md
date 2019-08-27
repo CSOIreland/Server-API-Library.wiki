@@ -13,7 +13,7 @@ More details about **The Server API Library** Configuration at [Configuration AP
 
 ## List
 
-Search for User at Active Directory in the configured Domain. Returns the Active Directory User.
+This method list Active Directory for the configured Domain.
 
 **Method:** `API.ActiveDirectory.List`
 
@@ -29,7 +29,7 @@ Search for User at Active Directory in the configured Domain. Returns the Active
 
 ## Search
 
-Search for User at Active Directory in the configured Domain. Returns the Active Directory User.
+This method search a user in Active Directory for the configured Domain
 
 **Method:** `API.ActiveDirectory.Search`
 
