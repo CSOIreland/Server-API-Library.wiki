@@ -36,7 +36,7 @@ Parse a Template located in Properties.Resources
 
 | Name | Type | Default | Description  |
 | :--- | :--- | :--- | :--- | 
-|`template`  | String  | Properties.Resources.eMail |default template  |
+|`template`  | String  |  |default template  |
 |`List`  | Object  |  |Dictionary Key Value Pair  |
 
 **Return:** `string`
