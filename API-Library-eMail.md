@@ -13,7 +13,7 @@ More details about **The Server API Library** Configuration at [Configuration AP
 
 ## Send
 
-Send an Email by using the default template. Returns `void`
+Send an Email by using the default template.
 
 **Method:** `API.eMail.Send`
 
