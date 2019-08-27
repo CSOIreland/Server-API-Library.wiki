@@ -15,7 +15,7 @@
     <!-- JSONRPC - Success response (case sensitive) -->
     <add key="API_JSONRPC_SUCCESS" value="success" />
     <!-- JSONRPC - Windows Authentication [ANONYMOUS, WINDOWS, ANY] -->
-    <add key="API_JSONRPC_AUTHENTICATION_TYPE" value="WINDOWS" />
+    <add key="API_JSONRPC_AUTHENTICATION_TYPE" value="ANY" />
 
    </appSettings>
   ...
@@ -135,7 +135,7 @@ More details about API Library MemCacheD at [API Library MemCacheD](https://gith
 	<!-- MemCacheD - Maximum validity in number of seconds that MemCacheD can handle (30 days = 2592000) -->
 	<add key="API_MEMCACHED_MAX_VALIDITY" value="2592000" />
 	<!-- MemCacheD - Salsa code to isolate the cache records form other applications or environments -->
-	<add key="API_MEMCACHED_SALSA" value="subdomain.domain.extension" />
+	<add key="API_MEMCACHED_SALSA" value="domain.extension" />
 
    </appSettings>
   ...
