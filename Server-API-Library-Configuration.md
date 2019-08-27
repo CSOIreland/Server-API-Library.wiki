@@ -86,14 +86,8 @@ More details about API Library eMail at [API Library eMail](https://github.com/C
      <!-- EMAIL - SMTP - Switch on [TRUE] or off [FALSE] the SSL -->
      <add key="API_EMAIL_SMTP_SSL" value="FALSE" />
 
-     <!-- EMAIL - TEMPLATE - Title -->
-     <add key="API_EMAIL_TEMPLATE_TITLE" value="" />
-     <!-- EMAIL - TEMPLATE - Sub Title -->
-     <add key="API_EMAIL_TEMPLATE_SUBTITLE" value="" />
-     <!-- EMAIL - TEMPLATE - Website Name -->
-     <add key="API_EMAIL_TEMPLATE_WEBSITE_NAME" value="" />
-     <!-- EMAIL - TEMPLATE - Website URL -->
-     <add key="API_EMAIL_TEMPLATE_WEBSITE_URL" value="" />
+    <!-- EMAIL - TEMPLATE - Datetime Mask  -->
+    <add key="API_EMAIL_DATETIME_MASK" value="dd/MM/yyyy - HH:mm:ss" />
 
    </appSettings>
   ...
