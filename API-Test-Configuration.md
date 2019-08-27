@@ -91,7 +91,7 @@ Screen shot The API.Test Solution reference to `API.Library`
 				<rule name="WWW-Authenticate" enabled="true" patternSyntax="Wildcard">
 					<match serverVariable="RESPONSE_WWW-Authenticate" pattern="*" />
 					<conditions>
-						<add input="{HTTP_ORIGIN}" pattern="https://domain" negate="true" />
+						<add input="{HTTP_ORIGIN}" pattern="https://domain.extension" negate="true" />
 					</conditions>
 					<action type="Rewrite" value="Anonymous" />
 				</rule>
