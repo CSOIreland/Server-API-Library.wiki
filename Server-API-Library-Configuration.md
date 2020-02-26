@@ -1,28 +1,28 @@
 [Home](Home) / [Configuration](Server-API-Library-Configuration) 
 
-### Solution App.config - Configuration
+### Configure the homonym-um Entity (Class) of the Library
+Each homonym-um Entity (Class) in the Library can be configured by amending the **Web.config** under the `<configuration><AppSettings>` section. 
 
-#### `src\API.Library\App.config` entries listed as below:
-
- * #### <a id="API-JSONRPC">API - JSONRPC</a>
-
-  More details about API Library JSONRPC at [API Library JSONRPC](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-JSONRPC)
+#### API - JSONRPC
+* `API_JSONRPC_SUCCESS` 
+Set the standard value when returning a successful JSON-RPC operation 
+* `API_JSONRPC_AUTHENTICATION_TYPE` 
+Choose the type of Authentication between `ANONYMOUS`, `WINDOWS`, `ANY`. The `ANY` will attempt to automatically detect the available authentication type between `ANONYMOUS` and `WINDOWS`.
+* `API_JSONRPC_STATELESS`
+Set to `TRUE` to enable a fully stateless implementation. `FALSE` will otherwise raise an implicit session in order to serialize/control the flow of requests.
+* `API_JSONRPC_MASK_PARAMETERS`
+List the name of the input parameters (coma separated and case insensitive) to be masked in the logs for confidentiality reasons (i.e. passwords, confidential information)
 
 ```xml
-<configuration>
-   ...
-   <appSettings>
-    <!-- JSONRPC - Success response (case sensitive) -->
-    <add key="API_JSONRPC_SUCCESS" value="success" />
-    <!-- JSONRPC - Windows Authentication [ANONYMOUS, WINDOWS, ANY] -->
-    <add key="API_JSONRPC_AUTHENTICATION_TYPE" value="ANY" />
-
-   </appSettings>
-  ...
-</configuration>
+<!-- JSONRPC - Success response (case sensitive) -->
+<add key="API_JSONRPC_SUCCESS" value="success" />
+<!-- JSONRPC - Windows Authentication [ANONYMOUS, WINDOWS, ANY] -->
+<add key="API_JSONRPC_AUTHENTICATION_TYPE" value="ANY" />
+<!-- JSONRPC - Stateless [TRUE, FALSE] -->
+<add key="API_JSONRPC_STATELESS" value="FALSE" />
+<!-- JSONRPC - Mask parameters (coma separated, case insensitive) -->
+<add key="API_JSONRPC_MASK_PARAMETERS" value="" />
 ```
-
- * #### <a id="API-Active-Directory">API - Active Directory</a>
 
 More details about API Library Active Directory at [API Library Active Directory](https://github.com/CSOIreland/Server-API-Library/wiki/API-Library-Active-Directory)
 
