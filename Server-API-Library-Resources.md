@@ -6,12 +6,13 @@
 
 The `packages.config` is the NuGet Package Manager file that maintains a flat list of all dependencies in the project, including the dependencies of other installed packages. Installed or restored packages are stored in a packages folder.
 
+**N.B.** Bare in mind to run intensive tests when upgrading any package.
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <packages>
   <package id="EnyimMemcached" version="2.16.0" targetFramework="net472" />
   <package id="FluentValidation" version="8.4.0" targetFramework="net472" />
-  <package id="HtmlAgilityPack" version="1.11.7" targetFramework="net472" />
   <package id="log4net" version="2.0.8" targetFramework="net472" />
   <package id="Newtonsoft.Json" version="12.0.2" targetFramework="net472" />
   <package id="System.Collections.Concurrent" version="4.3.0" targetFramework="net472" />
@@ -23,12 +24,8 @@ The `packages.config` is the NuGet Package Manager file that maintains a flat li
 
 ### NuGet Package Manager ![RequiredOK](https://user-images.githubusercontent.com/5030226/61056269-ed466880-a3ea-11e9-83e4-0e9888b6785e.png)
 
-NuGet is the package manager for .NET. The NuGet client tools provide the ability to produce and consume packages. The NuGet Gallery is the central package repository used by all package authors and consumers.
+NuGet is the package manager for .NET and it provides the ability to produce and consume packages. 
+The NuGet Gallery is the central package repository used by all package authors and consumers.
 
 * NuGet Package Manager: [NuGet Package Manager](https://www.nuget.org/)
 * NuGet Package Manager Download: [Download NuGet Package Manager](https://www.nuget.org/downloads)
-
-
-***
-
-More details about the **Server API Library** at [Server API Library](https://github.com/CSOIreland/Server-API-Library/wiki).
