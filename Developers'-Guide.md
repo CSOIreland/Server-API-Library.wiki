@@ -17,7 +17,7 @@ Up until version 5.0.0 this was done by ensuring that only the exposed classes a
 For example, the first piece of code shown below is not visible to the API. The second class is visible:
 
 ```csharp
-    [AllowAPICall]
+    
     public class CanBeCalled
     {
         public static dynamic Read()
@@ -26,6 +26,7 @@ For example, the first piece of code shown below is not visible to the API. The 
         }
     }
 
+    [AllowAPICall]
     public class CanNotBeCalled
     {
         public static dynamic Read()
@@ -36,3 +37,7 @@ For example, the first piece of code shown below is not visible to the API. The 
 
 ````
 ### IRequest Interface
+The API will pass a request to your application. If you wish to remain flexible as to whether the request is JSONRPC, RESTful or STATIC, you may set the input parameter as IRequest and deal with the differences in your code. However you may also simply request a concrete version of the request.
+
+### IResponse Interface
+Each version of the Request will have a corresponding Response version. Ensure you use the corresponding response type when returning control back to the API.
