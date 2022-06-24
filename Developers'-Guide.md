@@ -18,7 +18,7 @@ For example, the first piece of code shown below is not visible to the API. The 
 
 ```csharp
     
-    public class CanBeCalled
+    public class CanNotBeCalled
     {
         public static dynamic Read()
         {
@@ -27,7 +27,7 @@ For example, the first piece of code shown below is not visible to the API. The 
     }
 
     [AllowAPICall]
-    public class CanNotBeCalled
+    public class CanBeCalled
     {
         public static dynamic Read()
         {
