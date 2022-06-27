@@ -8,6 +8,7 @@ The API has the following Web request classes:
 * JSONRPC
 * RESTFUL
 * STATIC
+* HEAD
 
 Each of these classes has its own request and response classes. The request and response classes are abstracted to an IRequest and IResponse interface. However, you are free to choose whether to use the abstract or concrete classes.
 
